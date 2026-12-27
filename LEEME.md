@@ -3,7 +3,8 @@
 Server: `srv2310895.hstgr.cloud`
 
 ## Para jugar (Prism Launcher o Modrinth App)
-1. Instala la instancia que te pasaron (Prism: *Agregar instancia → Importar*).
+1. En Prism: *Agregar instancia → Importar* y pega este enlace:
+   `https://github.com/eligadoso/cobbleverse-pack/raw/main/instalar/COBBLEVERSE-Tilin-Prism.zip`
 2. Ábrela. Antes de que arranque el juego, se bajan o actualizan los mods solos.
 3. Listo. Cada vez que se agregue un mod, se instala la próxima vez que abras el juego.
 
