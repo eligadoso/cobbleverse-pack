@@ -3,7 +3,11 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 install -o root -g root -m 755 mc-sync mc-hardreset mc-ctl /usr/local/sbin/
-mkdir -p /opt/mcpanel && install -o root -g root -m 644 app.py index.html /opt/mcpanel/
+mkdir -p /opt/mcpanel/medallas && install -o root -g root -m 644 app.py index.html gimnasios.json /opt/mcpanel/
+install -o root -g root -m 644 medallas/*.png /opt/mcpanel/medallas/
+install -o root -g root -m 644 mc-datos.py /usr/local/lib/mc-datos.py
+[ -x /opt/mcdatos/venv/bin/python ] || { python3 -m venv /opt/mcdatos/venv && /opt/mcdatos/venv/bin/pip install -q nbtlib; }
+mkdir -p /var/lib/mcpanel && chown mcbot:mcbot /var/lib/mcpanel
 printf 'mcbot ALL=(root) NOPASSWD: /usr/local/sbin/mc-hardreset, /usr/local/sbin/mc-ctl\n' > /etc/sudoers.d/mcpanel
 chmod 440 /etc/sudoers.d/mcpanel && visudo -cf /etc/sudoers.d/mcpanel
 touch /var/log/mc-sync.log && chmod 644 /var/log/mc-sync.log

@@ -8,5 +8,6 @@ case "${1:-}" in
   mods)  find "$D/mods" -maxdepth 1 -type f \( -name '*.jar' -o -name '*.disabled' \) -printf '%f\n' ;;
   chat)  tail -n 20000 "$D/logs/latest.log" 2>/dev/null \
            | grep -E '\[Server thread/INFO\]: (\[Not Secure\] )?<[A-Za-z0-9_]{2,16}> ' | tail -n 150 || true ;;
-  *) echo "uso: mc-ctl start|stop|mods|chat" >&2; exit 2 ;;
+  datos) /opt/mcdatos/venv/bin/python /usr/local/lib/mc-datos.py ;;
+  *) echo "uso: mc-ctl start|stop|mods|chat|datos" >&2; exit 2 ;;
 esac

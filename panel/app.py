@@ -12,6 +12,57 @@ PACK_URL = "https://raw.githubusercontent.com/eligadoso/cobbleverse-pack/main/pa
 _cache_pack = {"t": 0, "mods": {}}
 CHAT_RE = re.compile(r"^\[(\d\d:\d\d:\d\d)\] \[Server thread/INFO\]: (?:\[Not Secure\] )?<([A-Za-z0-9_]{2,16})> (.*)$")
 
+import sqlite3
+from datetime import datetime
+DB = sqlite3.connect("/var/lib/mcpanel/panel.db", check_same_thread=False)
+DB.executescript("""CREATE TABLE IF NOT EXISTS meta(k TEXT PRIMARY KEY, v TEXT);
+CREATE TABLE IF NOT EXISTS victorias(uuid TEXT, gym TEXT, fecha TEXT, equipo TEXT, PRIMARY KEY(uuid, gym));""")
+_datos = {"jugadores": [], "t": 0}
+
+def _fecha(s):
+    try: return datetime.strptime(s, "%Y-%m-%d %H:%M:%S %z").timestamp()
+    except Exception: return 0
+
+async def vigilar_medallas():
+    """Cada minuto lee los datos del mundo y guarda el equipo con que se ganó cada medalla nueva."""
+    while True:
+        try:
+            txt = await asyncio.to_thread(ctl, "datos")
+            d = json.loads(txt)
+            fila = DB.execute("SELECT v FROM meta WHERE k='inicio'").fetchone()
+            inicio = float(fila[0]) if fila else time.time()
+            if not fila: DB.execute("INSERT INTO meta VALUES('inicio',?)", (str(inicio),))
+            for j in d["jugadores"]:
+                for gym, fecha in j["medallas"].items():
+                    if DB.execute("SELECT 1 FROM victorias WHERE uuid=? AND gym=?", (j["uuid"], gym)).fetchone():
+                        continue
+                    reciente = _fecha(fecha or "") >= inicio - 600
+                    DB.execute("INSERT INTO victorias VALUES(?,?,?,?)",
+                               (j["uuid"], gym, fecha, json.dumps(j["equipo"]) if reciente else None))
+            DB.commit()
+            _datos.update(jugadores=d["jugadores"], t=time.time())
+        except Exception as e:
+            print("vigilar_medallas:", e)
+        await asyncio.sleep(60)
+
+async def api_jugadores(_):
+    try:
+        conectados = set((await asyncio.to_thread(ping)).get("jugadores", []))
+    except Exception:
+        conectados = set()
+    out = []
+    for j in _datos["jugadores"]:
+        med = {}
+        for gym, fecha, eq in DB.execute("SELECT gym, fecha, equipo FROM victorias WHERE uuid=?", (j["uuid"],)):
+            med[gym] = {"fecha": fecha, "equipo": json.loads(eq) if eq else None}
+        out.append({"nombre": j["nombre"], "online": j["nombre"] in conectados, "minutos": j["minutos"],
+                    "ultima": j["ultima"], "equipo": j["equipo"], "medallas": med})
+    out.sort(key=lambda x: (not x["online"], -(len(x["medallas"])), -(x["ultima"] or 0)))
+    return web.json_response({"jugadores": out, "gimnasios": json.load(open(os.path.join(os.path.dirname(__file__), "gimnasios.json")))})
+
+async def _inicio(app):
+    app["vig"] = asyncio.create_task(vigilar_medallas())
+
 def ctl(*args):
     return subprocess.run(["sudo", "-n", "/usr/local/sbin/mc-ctl", *args], capture_output=True, text=True, timeout=30).stdout
 
@@ -150,8 +201,11 @@ async def index(_):
     return web.FileResponse(os.path.join(os.path.dirname(__file__), "index.html"))
 
 app = web.Application()
+app.on_startup.append(_inicio)
+app.router.add_static("/medallas/", os.path.join(os.path.dirname(__file__), "medallas"))
 app.add_routes([web.get("/", index), web.get("/api/estado", api_estado),
                 web.post("/api/hardreset", api_reset), web.get("/api/log", api_log),
                 web.post("/api/login", api_login), web.post("/api/accion/{accion}", api_accion),
-                web.get("/api/pendientes", api_pendientes), web.get("/api/chat", api_chat)])
+                web.get("/api/pendientes", api_pendientes), web.get("/api/chat", api_chat),
+                web.get("/api/jugadores", api_jugadores)])
 web.run_app(app, host="127.0.0.1", port=8090)

@@ -42,6 +42,26 @@
   .oculto{display:none}
   .top{display:flex;justify-content:space-between;align-items:center}
   .link{background:none;color:var(--sub);padding:0;font-weight:500;font-size:13px;text-decoration:underline}
+  .jcard{display:flex;flex-direction:column;gap:10px;padding:14px 0;border-top:1px solid var(--borde)}
+  .jcard:first-of-type{border-top:0;padding-top:4px}
+  .jtop{display:flex;align-items:center;gap:10px}
+  .jtop img{width:36px;height:36px;border-radius:8px;image-rendering:pixelated}
+  .jnom{font-weight:700}
+  .jinfo{color:var(--sub);font-size:12px}
+  .badge-on{color:var(--ok);font-size:11px;font-weight:700;margin-left:6px}
+  .meds{display:flex;flex-wrap:wrap;gap:6px}
+  .med{width:34px;height:34px;border-radius:8px;background:#0f131b;border:1px solid var(--borde);display:grid;place-items:center;cursor:pointer;position:relative}
+  .med img{width:24px;height:24px;image-rendering:pixelated}
+  .med.no img{filter:grayscale(1) brightness(.35)}
+  .med.si{border-color:#5a4b1c;background:#1d1a10}
+  .sep{width:1px;background:var(--borde);margin:0 2px}
+  #tip{position:fixed;z-index:10;background:#0b0e14;border:1px solid var(--borde);border-radius:10px;padding:10px 12px;font-size:13px;max-width:280px;pointer-events:none;box-shadow:0 8px 24px #0008}
+  #tip b{display:block;margin-bottom:2px}
+  #tip .eq{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-top:8px}
+  #tip .pk{text-align:center;font-size:11px;color:var(--sub)}
+  #tip .pk img{width:56px;height:56px;image-rendering:pixelated;display:block;margin:0 auto -6px}
+  #tip .pk .s{color:var(--acento)}
+  #tip .v{color:var(--sub);display:block}
 </style>
 </head>
 <body>
@@ -61,6 +81,12 @@
   <section class="card">
     <h2>Próxima actualización</h2>
     <div id="pend" class="sub">Revisando…</div>
+  </section>
+
+  <section class="card">
+    <h2>Entrenadores</h2>
+    <div class="sub" style="margin-bottom:6px">Pasa el mouse por una medalla para ver con qué equipo la ganó.</div>
+    <div id="jugadores" class="sub">Cargando…</div>
   </section>
 
   <section class="card" id="login">
@@ -88,6 +114,7 @@
     <div class="sub" style="margin-top:8px">Solo mensajes de jugadores de la sesión actual del server. Hora de Chile.</div>
   </section>
 </main>
+<div id="tip" hidden></div>
 <script>
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -160,8 +187,59 @@ document.querySelectorAll('[data-a]').forEach(b => b.onclick = async () => {
   setTimeout(() => document.querySelectorAll('[data-a]').forEach(x => x.disabled = false), 8000);
 });
 $('ip').onclick = () => navigator.clipboard?.writeText($('ip').textContent);
-mostrarAdmin(); estado(); pendientes();
-setInterval(estado, 10000); setInterval(chat, 5000); setInterval(log, 15000); setInterval(pendientes, 120000);
+
+let GYM = [];
+const sprite = (p) => `https://play.pokemonshowdown.com/sprites/${p.shiny ? 'gen5-shiny' : 'gen5'}/${encodeURIComponent(p.especie.replace(/[^a-z0-9]/g,''))}.png`;
+const tiempo = (m) => m >= 60 ? `${Math.floor(m/60)} h ${m%60} min` : `${m} min`;
+function hace(ts){
+  if (!ts) return 'nunca';
+  const s = Date.now()/1000 - ts;
+  if (s < 3600) return `hace ${Math.max(1,Math.round(s/60))} min`;
+  if (s < 86400) return `hace ${Math.round(s/3600)} h`;
+  return `hace ${Math.round(s/86400)} días`;
+}
+function fechaMed(f){
+  if (!f) return '';
+  const d = new Date(f.replace(' ', 'T').replace(/ ([+-]\d\d)(\d\d)$/, '$1:$2'));
+  return isNaN(d) ? f : d.toLocaleString('es-CL',{timeZone:'America/Santiago',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
+}
+async function jugadores(){
+  const r = await api('api/jugadores'); GYM = r.gimnasios || [];
+  if (!r.jugadores || !r.jugadores.length) { $('jugadores').textContent = 'Todavía no hay datos (se actualizan cada minuto).'; return; }
+  $('jugadores').innerHTML = r.jugadores.map((j, ji) => {
+    const meds = GYM.map((g, gi) => {
+      const m = j.medallas[g.id];
+      const sep = (gi > 0 && GYM[gi-1].tipo !== g.tipo) ? '<span class="sep"></span>' : '';
+      return `${sep}<span class="med ${m ? 'si' : 'no'}" data-j="${ji}" data-g="${gi}"><img src="medallas/${g.icono}" alt=""></span>`;
+    }).join('');
+    const n = Object.keys(j.medallas).length;
+    return `<div class="jcard"><div class="jtop"><img src="https://mc-heads.net/avatar/${encodeURIComponent(j.nombre)}/36" alt="">
+      <div><div class="jnom">${esc(j.nombre)}${j.online ? '<span class="badge-on">● EN LÍNEA</span>' : ''}</div>
+      <div class="jinfo">${n}/${GYM.length} victorias · ${tiempo(j.minutos)} jugadas · ${j.online ? 'conectado ahora' : 'última vez ' + hace(j.ultima)}</div></div></div>
+      <div class="meds">${meds}</div></div>`;
+  }).join('');
+  window._J = r.jugadores;
+}
+function tipHtml(j, g){
+  const m = j.medallas[g.id];
+  let h = `<b>${esc(g.medalla)} · ${esc(g.lider)}</b>`;
+  if (!m) return h + '<span class="v">Todavía no la gana.</span>';
+  h += `<span class="v">Ganada ${esc(fechaMed(m.fecha))}</span>`;
+  if (!m.equipo) return h + '<div class="v" style="margin-top:6px">Equipo no registrado (la ganó antes de que se empezaran a guardar los equipos).</div>';
+  return h + '<div class="eq">' + m.equipo.map(p => `<div class="pk"><img src="${sprite(p)}" alt="" onerror="this.style.visibility='hidden'">${esc(p.apodo || p.especie)}${p.shiny ? ' <span class="s">★</span>' : ''}<br>Nv. ${p.nivel}</div>`).join('') + '</div>';
+}
+document.addEventListener('mouseover', e => {
+  const el = e.target.closest('.med'); const t = $('tip');
+  if (!el || !window._J) { t.hidden = true; return; }
+  t.innerHTML = tipHtml(window._J[+el.dataset.j], GYM[+el.dataset.g]); t.hidden = false;
+  const r = el.getBoundingClientRect(), w = t.offsetWidth, hh = t.offsetHeight;
+  t.style.left = Math.max(8, Math.min(innerWidth - w - 8, r.left + r.width/2 - w/2)) + 'px';
+  t.style.top = (r.top - hh - 8 < 8 ? r.bottom + 8 : r.top - hh - 8) + 'px';
+});
+document.addEventListener('scroll', () => $('tip').hidden = true, true);
+
+mostrarAdmin(); estado(); pendientes(); jugadores();
+setInterval(estado, 10000); setInterval(chat, 5000); setInterval(log, 15000); setInterval(pendientes, 120000); setInterval(jugadores, 60000);
 </script>
 </body>
 </html>
