@@ -1,0 +1,13 @@
+name = "supermartijn642corelib-1.1.26a-fabric-mc1.21.jar"
+filename = "supermartijn642corelib-1.1.26a-fabric-mc1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rOUBggPv/versions/MJdcUmeo/supermartijn642corelib-1.1.26a-fabric-mc1.21.jar"
+hash-format = "sha1"
+hash = "20fa4fc1f9d9ce5e0d9c521c6ea32f24bbb67f1b"
+
+[update]
+[update.modrinth]
+mod-id = "rOUBggPv"
+version = "MJdcUmeo"

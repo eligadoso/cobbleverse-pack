@@ -1,0 +1,13 @@
+name = "COBBLEVERSE Tilin"
+author = "eligadoso"
+version = "1.8.1-1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "990a769490643aba1d687f84ce875b7ea673fa00080c6ca1f1a032b0717d38fe"
+
+[versions]
+minecraft = "1.21.1"
+fabric = "0.19.5"

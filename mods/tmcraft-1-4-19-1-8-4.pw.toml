@@ -1,0 +1,13 @@
+name = "tmcraft-1.4.19+1.8.4.jar"
+filename = "tmcraft-1.4.19+1.8.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HU6mkUZs/versions/aZiPJqde/tmcraft-1.4.19%2B1.8.4.jar"
+hash-format = "sha1"
+hash = "04c86dd02a2802d4eb934ebbc07593eedbb2efac"
+
+[update]
+[update.modrinth]
+mod-id = "HU6mkUZs"
+version = "aZiPJqde"

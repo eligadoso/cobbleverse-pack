@@ -1,0 +1,13 @@
+name = "particular-1.21.1-Fabric-1.6.1.jar"
+filename = "particular-1.21.1-Fabric-1.6.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pYFUU6cq/versions/hjHbb49j/particular-1.21.1-Fabric-1.6.1.jar"
+hash-format = "sha1"
+hash = "504969056aad91636092e568f42589b3b217aa0a"
+
+[update]
+[update.modrinth]
+mod-id = "pYFUU6cq"
+version = "hjHbb49j"

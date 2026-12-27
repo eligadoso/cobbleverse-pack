@@ -1,0 +1,13 @@
+name = "apexhosting-partner-link-fabric-1.21.1-1.1.1.jar"
+filename = "apexhosting-partner-link-fabric-1.21.1-1.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/32A5wpl8/versions/Oq15gOUv/apexhosting-partner-link-fabric-1.21.1-1.1.1.jar"
+hash-format = "sha1"
+hash = "777561b4429eeb605671c16c3436b4f64f03da78"
+
+[update]
+[update.modrinth]
+mod-id = "32A5wpl8"
+version = "Oq15gOUv"

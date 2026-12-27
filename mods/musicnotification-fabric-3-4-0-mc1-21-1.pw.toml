@@ -1,0 +1,13 @@
+name = "musicnotification-fabric-3.4.0+mc1.21.1.jar"
+filename = "musicnotification-fabric-3.4.0+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/A4YQgwzz/versions/DN5i43CB/musicnotification-fabric-3.4.0%2Bmc1.21.1.jar"
+hash-format = "sha1"
+hash = "eae3db62ef37bb2435b2f3ce0768f6b4d0671a64"
+
+[update]
+[update.modrinth]
+mod-id = "A4YQgwzz"
+version = "DN5i43CB"

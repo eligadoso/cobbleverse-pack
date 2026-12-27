@@ -1,0 +1,13 @@
+name = "biomereplacer-2.1-hippo-fabric.jar"
+filename = "biomereplacer-2.1-hippo-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DAXbR0Wj/versions/IeQCQzcl/biomereplacer-2.1-hippo-fabric.jar"
+hash-format = "sha1"
+hash = "8e3573f3384e7031afa663d7fe3dbbd0011bae9c"
+
+[update]
+[update.modrinth]
+mod-id = "DAXbR0Wj"
+version = "IeQCQzcl"

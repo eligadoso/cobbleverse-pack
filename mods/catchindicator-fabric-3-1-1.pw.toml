@@ -1,0 +1,13 @@
+name = "catchindicator-fabric-3.1.1.jar"
+filename = "catchindicator-fabric-3.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/tpTcu2PM/versions/FET2GmZK/catchindicator-fabric-3.1.1.jar"
+hash-format = "sha1"
+hash = "67d86d8c8ab5420020e0fd1392eb05a2b5db024d"
+
+[update]
+[update.modrinth]
+mod-id = "tpTcu2PM"
+version = "FET2GmZK"

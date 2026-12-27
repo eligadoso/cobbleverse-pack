@@ -1,0 +1,13 @@
+name = "CobbleFurnies-fabric-1.2.jar"
+filename = "CobbleFurnies-fabric-1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/AXY1OO9m/versions/54k31lEX/CobbleFurnies-fabric-1.2.jar"
+hash-format = "sha1"
+hash = "a71f20907c3350680a11054584cf96963f5875e5"
+
+[update]
+[update.modrinth]
+mod-id = "AXY1OO9m"
+version = "54k31lEX"

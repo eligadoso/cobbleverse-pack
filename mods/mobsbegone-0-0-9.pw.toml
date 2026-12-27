@@ -1,0 +1,13 @@
+name = "MobsBeGone-0.0.9.jar"
+filename = "MobsBeGone-0.0.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hXvXSxxg/versions/ZGbHcluC/MobsBeGone-0.0.9.jar"
+hash-format = "sha1"
+hash = "5fd48e10f329c8a526565a9073e395f36c23b5b5"
+
+[update]
+[update.modrinth]
+mod-id = "hXvXSxxg"
+version = "ZGbHcluC"

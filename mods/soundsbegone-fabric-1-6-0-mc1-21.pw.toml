@@ -1,0 +1,13 @@
+name = "soundsbegone-fabric-1.6.0+mc1.21.jar"
+filename = "soundsbegone-fabric-1.6.0+mc1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FOIvwGKz/versions/HJwHCWgs/soundsbegone-fabric-1.6.0%2Bmc1.21.jar"
+hash-format = "sha1"
+hash = "9542a50b8de9d87d9f4be65d7c0cbddbdb0e3f0d"
+
+[update]
+[update.modrinth]
+mod-id = "FOIvwGKz"
+version = "HJwHCWgs"

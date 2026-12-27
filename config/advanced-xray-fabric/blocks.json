@@ -1,0 +1,265 @@
+[
+  {
+    "name": "default",
+    "entries": [
+      {
+        "state": "{Name:\"minecraft:diamond_ore\"}",
+        "name": "Mena de diamante",
+        "color": "#24079a",
+        "order": 2,
+        "isDefault": true,
+        "active": false
+      },
+      {
+        "state": "{Name:\"minecraft:redstone_ore\",Properties:{lit:\"false\"}}",
+        "name": "Mena de redstone",
+        "color": "#ff0000",
+        "order": 3,
+        "isDefault": false,
+        "active": false
+      },
+      {
+        "state": "{Name:\"minecraft:lapis_ore\"}",
+        "name": "Mena de lapislázuli",
+        "color": "#951151",
+        "order": 4,
+        "isDefault": true,
+        "active": false
+      },
+      {
+        "state": "{Name:\"minecraft:coal_ore\"}",
+        "name": "Mena de carbón",
+        "color": "#498b47",
+        "order": 5,
+        "isDefault": true,
+        "active": false
+      },
+      {
+        "state": "{Name:\"minecraft:emerald_ore\"}",
+        "name": "Mena de esmeralda",
+        "color": "#520090",
+        "order": 6,
+        "isDefault": true,
+        "active": false
+      },
+      {
+        "state": "{Name:\"minecraft:copper_ore\"}",
+        "name": "Mena de cobre",
+        "color": "#b6709f",
+        "order": 7,
+        "isDefault": true,
+        "active": false
+      },
+      {
+        "state": "{Name:\"minecraft:deepslate_gold_ore\"}",
+        "name": "Mena de oro de pizarra profunda",
+        "color": "#8d9609",
+        "order": 8,
+        "isDefault": true,
+        "active": false
+      },
+      {
+        "state": "{Name:\"minecraft:deepslate_iron_ore\"}",
+        "name": "Mena de hierro de pizarra profunda",
+        "color": "#098638",
+        "order": 9,
+        "isDefault": true,
+        "active": true
+      },
+      {
+        "state": "{Name:\"minecraft:deepslate_diamond_ore\"}",
+        "name": "Mena de diamante de pizarra profunda",
+        "color": "#a983c3",
+        "order": 10,
+        "isDefault": true,
+        "active": false
+      },
+      {
+        "state": "{Name:\"minecraft:deepslate_redstone_ore\",Properties:{lit:\"false\"}}",
+        "name": "Mena de redstone de pizarra profunda",
+        "color": "#667570",
+        "order": 11,
+        "isDefault": true,
+        "active": false
+      },
+      {
+        "state": "{Name:\"minecraft:deepslate_lapis_ore\"}",
+        "name": "Mena de lapislázuli de pizarra profunda",
+        "color": "#197d5f",
+        "order": 12,
+        "isDefault": true,
+        "active": false
+      },
+      {
+        "state": "{Name:\"minecraft:deepslate_coal_ore\"}",
+        "name": "Mena de carbón de pizarra profunda",
+        "color": "#679e76",
+        "order": 13,
+        "isDefault": true,
+        "active": false
+      },
+      {
+        "state": "{Name:\"minecraft:deepslate_emerald_ore\"}",
+        "name": "Mena de esmeralda de pizarra profunda",
+        "color": "#513dd8",
+        "order": 14,
+        "isDefault": true,
+        "active": false
+      },
+      {
+        "state": "{Name:\"minecraft:deepslate_copper_ore\"}",
+        "name": "Mena de cobre de pizarra profunda",
+        "color": "#a2624e",
+        "order": 15,
+        "isDefault": true,
+        "active": false
+      },
+      {
+        "state": "{Name:\"minecraft:nether_gold_ore\"}",
+        "name": "Mena de oro del Nether",
+        "color": "#1a06a1",
+        "order": 16,
+        "isDefault": true,
+        "active": false
+      },
+      {
+        "state": "{Name:\"minecraft:ancient_debris\"}",
+        "name": "Escombros ancestrales",
+        "color": "#4927c2",
+        "order": 17,
+        "isDefault": true,
+        "active": false
+      },
+      {
+        "state": "{Name:\"mega_showdown:mega_meteorid_block\"}",
+        "name": "Bloque de Mega Meteorito",
+        "color": "#46c5b6",
+        "order": 19,
+        "isDefault": true,
+        "active": false
+      },
+      {
+        "state": "{Name:\"mega_showdown:mega_stone_crystal\",Properties:{facing:\"north\"}}",
+        "name": "Cristal de Megapiedra",
+        "color": "#ff00ff",
+        "order": 20,
+        "isDefault": true,
+        "active": true
+      },
+      {
+        "state": "{Name:\"mega_showdown:mega_meteorid_water_ore\"}",
+        "name": "Mena de Mega Meteorito de Piedra",
+        "color": "#ff0000",
+        "order": 21,
+        "isDefault": true,
+        "active": false
+      },
+      {
+        "state": "{Name:\"mega_showdown:mega_meteorid_dawn_ore\"}",
+        "name": "Mena de Mega Meteorito de Piedra",
+        "color": "#ff0000",
+        "order": 22,
+        "isDefault": true,
+        "active": false
+      },
+      {
+        "state": "{Name:\"cobblemon:deepslate_crystal_core\"}",
+        "name": "Núcleo de Cristal de Pizarra pro",
+        "color": "#316b3d",
+        "order": 23,
+        "isDefault": false,
+        "active": false
+      },
+      {
+        "state": "{Name:\"mega_showdown:keystone_ore\"}",
+        "name": "Mena de Piedra Activadora",
+        "color": "#ffff00",
+        "order": 24,
+        "isDefault": false,
+        "active": true
+      },
+      {
+        "state": "{Name:\"minecraft:chest\",Properties:{facing:\"north\",type:\"single\",waterlogged:\"false\"}}",
+        "name": "Cofre",
+        "color": "#ff0000",
+        "order": 25,
+        "isDefault": true,
+        "active": false
+      },
+      {
+        "state": "{Name:\"cobblemon:gilded_chest\",Properties:{facing:\"south\",waterlogged:\"false\"}}",
+        "name": "Cofre dorado",
+        "color": "#00ff54",
+        "order": 26,
+        "isDefault": true,
+        "active": true
+      },
+      {
+        "state": "{Name:\"cobblemon:chilan_berry\",Properties:{age:\"0\",generated:\"false\",mulch:\"none\",rooted:\"false\"}}",
+        "name": "block.cobblemon.chilan_berry",
+        "color": "#ff87ff",
+        "order": 27,
+        "isDefault": true,
+        "active": false
+      },
+      {
+        "state": "{Name:\"cobblemon:red_mint_leaf_litter\",Properties:{amount:\"1\",facing:\"north\"}}",
+        "name": "block.cobblemon.red_mint_leaf_li",
+        "color": "#ff0000",
+        "order": 27,
+        "isDefault": true,
+        "active": true
+      },
+      {
+        "state": "{Name:\"cobblemon:poison_gem_block\"}",
+        "name": "Bloque de gema veneno",
+        "color": "#ff00d7",
+        "order": 27,
+        "isDefault": true,
+        "active": false
+      },
+      {
+        "state": "{Name:\"cobblemon:poison_gem_cluster\",Properties:{facing:\"up\",growth_type:\"full\",stage:\"0\"}}",
+        "name": "Cúmulo de gema veneno",
+        "color": "#ba00f9",
+        "order": 28,
+        "isDefault": true,
+        "active": false
+      },
+      {
+        "state": "{Name:\"minecraft:nether_quartz_ore\"}",
+        "name": "Mena de cuarzo del Nether",
+        "color": "#00ff00",
+        "order": 29,
+        "isDefault": true,
+        "active": true
+      },
+      {
+        "state": "{Name:\"minecraft:nether_gold_ore\"}",
+        "name": "Mena de oro del Nether",
+        "color": "#ffff00",
+        "order": 30,
+        "isDefault": true,
+        "active": false
+      },
+      {
+        "state": "{Name:\"minecraft:cobweb\"}",
+        "name": "Telaraña",
+        "color": "#00008b",
+        "order": 31,
+        "isDefault": true,
+        "active": false
+      },
+      {
+        "state": "{Name:\"minecraft:iron_ore\"}",
+        "name": "Mena de hierro",
+        "color": "#ff6f46",
+        "order": 32,
+        "isDefault": true,
+        "active": false
+      }
+    ],
+    "order": 0,
+    "active": true
+  }
+]

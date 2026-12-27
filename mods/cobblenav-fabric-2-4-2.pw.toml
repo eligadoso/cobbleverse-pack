@@ -1,0 +1,13 @@
+name = "cobblenav-fabric-2.4.2.jar"
+filename = "cobblenav-fabric-2.4.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/bI8Nt3uA/versions/wq3mHFqw/cobblenav-fabric-2.4.2.jar"
+hash-format = "sha1"
+hash = "3cc7b24e9a62c82191de5473764283333b1b4d76"
+
+[update]
+[update.modrinth]
+mod-id = "bI8Nt3uA"
+version = "wq3mHFqw"

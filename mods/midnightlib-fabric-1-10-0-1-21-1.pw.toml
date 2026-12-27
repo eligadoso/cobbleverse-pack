@@ -1,0 +1,13 @@
+name = "midnightlib-fabric-1.10.0+1.21.1.jar"
+filename = "midnightlib-fabric-1.10.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/codAaoxh/versions/jQ0KXdpD/midnightlib-fabric-1.10.0%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "3120b1329ab0d01b4af4e659495259bffee2ddae"
+
+[update]
+[update.modrinth]
+mod-id = "codAaoxh"
+version = "jQ0KXdpD"

@@ -1,0 +1,13 @@
+name = "E19-Master-Klefki-Version.zip"
+filename = "E19-Master-Klefki-Version.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Va3BanZa/versions/3jx6cvRq/E19%20Master%20Klefki%20Version.zip"
+hash-format = "sha1"
+hash = "cd49eda6e64a74eaa71b4a726890588cbdfb9f57"
+
+[update]
+[update.modrinth]
+mod-id = "Va3BanZa"
+version = "3jx6cvRq"

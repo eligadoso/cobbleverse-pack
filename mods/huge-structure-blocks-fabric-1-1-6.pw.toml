@@ -1,0 +1,13 @@
+name = "huge-structure-blocks-fabric-1.1.6.jar"
+filename = "huge-structure-blocks-fabric-1.1.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/AMLtKGdJ/versions/jZrAT0D5/huge-structure-blocks-fabric-1.1.6.jar"
+hash-format = "sha1"
+hash = "e47182aa7c96a04e79eab7db8851f4d7615d3f40"
+
+[update]
+[update.modrinth]
+mod-id = "AMLtKGdJ"
+version = "jZrAT0D5"

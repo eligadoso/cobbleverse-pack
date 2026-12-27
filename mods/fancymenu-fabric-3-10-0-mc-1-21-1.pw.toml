@@ -1,0 +1,13 @@
+name = "fancymenu_fabric_3.10.0_MC_1.21.1.jar"
+filename = "fancymenu_fabric_3.10.0_MC_1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Wq5SjeWM/versions/NlGYrvFz/fancymenu_fabric_3.10.0_MC_1.21.1.jar"
+hash-format = "sha1"
+hash = "15b0d87fddc2e40b0c03d6e5b54466fffafb7982"
+
+[update]
+[update.modrinth]
+mod-id = "Wq5SjeWM"
+version = "NlGYrvFz"

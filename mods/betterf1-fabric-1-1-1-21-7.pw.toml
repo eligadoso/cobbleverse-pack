@@ -1,0 +1,13 @@
+name = "BetterF1-Fabric-1.1+1.21.7.jar"
+filename = "BetterF1-Fabric-1.1+1.21.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/2JIeCmxb/versions/S81P3LsG/BetterF1-Fabric-1.1%2B1.21.7.jar"
+hash-format = "sha1"
+hash = "218c3aa2ae3356309997deae0861133e9f861581"
+
+[update]
+[update.modrinth]
+mod-id = "2JIeCmxb"
+version = "S81P3LsG"

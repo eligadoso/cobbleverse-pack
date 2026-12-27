@@ -1,0 +1,13 @@
+name = "LegendaryMonuments-Cobbleverse.jar"
+filename = "LegendaryMonuments-Cobbleverse.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/m6RyHSbV/versions/RtYJBrxd/LegendaryMonuments-Cobbleverse.jar"
+hash-format = "sha1"
+hash = "9c86e9dfda8be63bbc01ab03160c8bf5ae8185ac"
+
+[update]
+[update.modrinth]
+mod-id = "m6RyHSbV"
+version = "RtYJBrxd"

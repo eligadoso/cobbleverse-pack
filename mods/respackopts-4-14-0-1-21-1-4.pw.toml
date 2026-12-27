@@ -1,0 +1,13 @@
+name = "respackopts-4.14.0-1.21.1.4.jar"
+filename = "respackopts-4.14.0-1.21.1.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TiF5QWZY/versions/y5eBSMkZ/respackopts-4.14.0%2B1.21.1.4.jar"
+hash-format = "sha1"
+hash = "f32957a737d953a0422d4aaa5111ed1c1fe4a2ba"
+
+[update]
+[update.modrinth]
+mod-id = "TiF5QWZY"
+version = "y5eBSMkZ"
