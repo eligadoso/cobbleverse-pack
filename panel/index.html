@@ -126,7 +126,7 @@ let ultimoChat = '';
 async function chat(){
   if (!token) return;
   const r = await api('api/chat'); if (!r.ok) return;
-  const html = r.mensajes.length ? r.mensajes.map(m => `<div><span class="h">${horaChile(m.hora)}</span><span class="n">${esc(m.jugador)}</span>${esc(m.texto)}</div>`).join('')
+  const html = r.mensajes.length ? r.mensajes.map(m => `<div><span class="h">${horaChile(m.hora)}</span><span class="n">${esc(m.jugador)}</span>${m.texto.startsWith('xaero-waypoint:') ? '<span class="v">📍 compartió un waypoint ' + esc((m.texto.split(':')[1]||'')) + '</span>' : esc(m.texto)}</div>`).join('')
                                  : '<span class="v">Todavía no hay mensajes en esta sesión.</span>';
   if (html === ultimoChat) return;
   const c = $('chat'), abajo = c.scrollHeight - c.scrollTop - c.clientHeight < 40;

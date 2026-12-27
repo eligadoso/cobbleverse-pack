@@ -101,21 +101,20 @@ async def mods_pack():
     async with aiohttp.ClientSession() as s:
         async with s.get(PACK_URL) as r: pack = tomllib.loads(await r.text())
         async with s.get(base + pack["index"]["file"]) as r: idx = tomllib.loads(await r.text())
-        for f in idx.get("files", []):
-            if not f["file"].startswith("mods/"): continue
+        async def uno(f):
             if f.get("metafile"):
                 async with s.get(base + urllib.parse.quote(f["file"])) as r: m = tomllib.loads(await r.text())
-                if m.get("side") == "client": continue
-                out[m["filename"]] = m.get("name", m["filename"])
+                if m.get("side") != "client": out[m["filename"]] = m.get("name", m["filename"])
             else:
                 n = f["file"].split("/", 1)[1]; out[n] = n
+        await asyncio.gather(*(uno(f) for f in idx.get("files", []) if f["file"].startswith("mods/")))
     _cache_pack.update(t=time.time(), mods=out)
     return out
 
 async def api_pendientes(_):
     try:
         pack = await mods_pack()
-        instalados = set((await asyncio.to_thread(ctl, "mods")).split())
+        instalados = set(l.strip() for l in (await asyncio.to_thread(ctl, "mods")).splitlines() if l.strip())
     except Exception as e:
         return web.json_response({"ok": False, "error": str(e)})
     if not instalados:
