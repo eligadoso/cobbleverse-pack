@@ -191,12 +191,12 @@
 		   Options: yes, per_player, no
 		   Default: no
 		*/
-		enabled: "no",
+		enabled: "yes",
 		/* What percentage of a player's experience should be dropped on death?
 		   Options: [0, 100]
 		   Default: 60
 		*/
-		preservedPercentage: 60,
+		preservedPercentage: 100,
 	},
 	/* When a dead player's inventory is dropped, certain items can be kept based on their type, NBT, or an
 	   allow or block-list. Can be used on as part of the per-player feature.

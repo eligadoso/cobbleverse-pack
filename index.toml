@@ -678,7 +678,7 @@ hash = "dca55a2792451b31424cd5c24037141ec57cdca51955d062dd908fa9ca6a3e9c"
 
 [[files]]
 file = "config/lenientdeath.json5"
-hash = "154a177821d960173983ff5694ab9e7eff13cf5ed0494c6f3a8706db873d2fbd"
+hash = "14fe12bc5f57230a94c4079b3d115ad507cd53e2fc1ee2092b9ba5ceeede83eb"
 
 [[files]]
 file = "config/libjf-config-core-v2.json5"
