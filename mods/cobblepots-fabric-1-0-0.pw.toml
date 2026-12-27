@@ -1,0 +1,13 @@
+name = "CobblePots-Fabric-1.0.0.jar"
+filename = "CobblePots-Fabric-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FVLJuAnc/versions/kwJtf9j5/CobblePots-Fabric-1.0.0.jar"
+hash-format = "sha1"
+hash = "b8dc24f609ec4f4f573c9a8b261c564bcce39d0f"
+
+[update]
+[update.modrinth]
+mod-id = "FVLJuAnc"
+version = "kwJtf9j5"

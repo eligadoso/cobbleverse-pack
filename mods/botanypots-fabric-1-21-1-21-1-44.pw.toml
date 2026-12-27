@@ -1,0 +1,13 @@
+name = "botanypots-fabric-1.21.1-21.1.44.jar"
+filename = "botanypots-fabric-1.21.1-21.1.44.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/U6BUTZ7K/versions/vb3XbVhI/botanypots-fabric-1.21.1-21.1.44.jar"
+hash-format = "sha1"
+hash = "8121a4a9f2e02d7ab08493f8e46e9a3905c78191"
+
+[update]
+[update.modrinth]
+mod-id = "U6BUTZ7K"
+version = "vb3XbVhI"
