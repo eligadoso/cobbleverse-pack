@@ -634,7 +634,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "3ed7fa06225c8a20122d05682e71c25a4097400f62e770572f90e841587c01e7"
+hash = "8573739b92551cc3200876680e915fd87e089a4cbbcb8521cab18a73558cf7a8"
 
 [[files]]
 file = "config/jade/hide-blocks.json"
