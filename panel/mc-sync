@@ -1,0 +1,23 @@
+#!/bin/bash
+# Sincroniza los mods del servidor con el pack de GitHub (lado servidor).
+# Uso: mc-sync            -> solo sincroniza (los cambios entran en el próximo reinicio)
+#      mc-sync --reiniciar -> sincroniza y reinicia el servidor ahora
+set -euo pipefail
+D=/home/amp/.ampdata/instances/COBBLEVERSE01/Minecraft
+URL=https://raw.githubusercontent.com/eligadoso/cobbleverse-pack/main/pack.toml
+JAVA=/usr/lib/jvm/temurin-21-jdk-amd64/bin/java
+LOG=/var/log/mc-sync.log
+exec >>"$LOG" 2>&1
+echo "=== $(date '+%F %T') inicio ${1:-}"
+cd "$D"
+if [ ! -s packwiz-installer.jar ]; then
+  curl -fsSLo packwiz-installer.jar https://github.com/packwiz/packwiz-installer/releases/latest/download/packwiz-installer.jar
+  chown amp:amp packwiz-installer.jar
+fi
+sudo -u amp env LANG=C.UTF-8 "$JAVA" -Dsun.jnu.encoding=UTF-8 -cp packwiz-installer.jar \
+  link.infra.packwiz.installer.Main -g -s server "$URL"
+if [ "${1:-}" = "--reiniciar" ]; then
+  echo "reiniciando servidor"
+  sudo -u amp ampinstmgr restart COBBLEVERSE01
+fi
+echo "=== $(date '+%F %T') listo"

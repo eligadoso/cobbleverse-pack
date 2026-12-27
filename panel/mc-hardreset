@@ -1,0 +1,6 @@
+#!/bin/bash
+# Lo llama el panel web (vía sudo). Evita dos actualizaciones a la vez.
+exec 9>/run/mc-sync.lock
+flock -n 9 || exit 1
+/usr/local/sbin/mc-sync --reiniciar
+rm -f /run/mc-sync.lock

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>COBBLEVERSE · Estado del server</title>
+<style>
+  :root{--bg:#10131a;--card:#181d27;--borde:#262d3b;--txt:#e7ebf3;--sub:#8a93a6;--ok:#3ecf8e;--mal:#ef5b5b;--acento:#f2c94c}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--txt);
+       min-height:100vh;display:flex;justify-content:center;padding:32px 16px}
+  main{width:100%;max-width:560px;display:flex;flex-direction:column;gap:16px}
+  h1{font-size:22px;margin:0 0 4px;letter-spacing:.3px}
+  .ip{color:var(--sub);font-size:14px}
+  .ip code{background:var(--card);border:1px solid var(--borde);padding:2px 8px;border-radius:6px;color:var(--txt);cursor:pointer}
+  .card{background:var(--card);border:1px solid var(--borde);border-radius:14px;padding:20px}
+  .estado{display:flex;align-items:center;gap:12px;font-weight:600}
+  .punto{width:12px;height:12px;border-radius:50%;background:var(--sub)}
+  .on .punto{background:var(--ok);box-shadow:0 0 12px var(--ok)}
+  .off .punto{background:var(--mal)}
+  .num{font-size:48px;font-weight:700;line-height:1;margin:16px 0 4px;font-variant-numeric:tabular-nums}
+  .num small{font-size:20px;color:var(--sub);font-weight:500}
+  .sub{color:var(--sub);font-size:13px}
+  ul{list-style:none;padding:0;margin:12px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+  li{display:flex;align-items:center;gap:8px;background:#0f131b;border:1px solid var(--borde);border-radius:999px;padding:4px 12px 4px 4px;font-size:14px}
+  li img{width:24px;height:24px;border-radius:6px;image-rendering:pixelated}
+  .vacio{color:var(--sub);font-size:14px;margin-top:12px}
+  h2{font-size:15px;margin:0 0 6px}
+  p{margin:0 0 14px;color:var(--sub);font-size:14px;line-height:1.5}
+  input{width:100%;padding:10px 12px;border-radius:8px;border:1px solid var(--borde);background:#0f131b;color:var(--txt);font-size:15px;margin-bottom:10px}
+  button{width:100%;padding:11px;border:0;border-radius:8px;background:var(--mal);color:#fff;font-weight:700;font-size:15px;cursor:pointer}
+  button:disabled{opacity:.5;cursor:default}
+  .msg{font-size:14px;margin-top:10px;min-height:1em}
+  .log{font-family:ui-monospace,Consolas,monospace;font-size:12px;color:var(--sub);margin-top:10px;white-space:pre-wrap}
+</style>
+</head>
+<body>
+<main>
+  <div>
+    <h1>COBBLEVERSE</h1>
+    <div class="ip">Conéctate a <code id="ip" title="Copiar">srv2310895.hstgr.cloud</code></div>
+  </div>
+
+  <section class="card" id="cardEstado">
+    <div class="estado" id="estado"><span class="punto"></span><span id="estadoTxt">Consultando…</span></div>
+    <div class="num" id="num">–<small> / –</small></div>
+    <div class="sub">jugadores conectados</div>
+    <ul id="lista"></ul>
+    <div class="vacio" id="vacio" hidden>No hay nadie conectado ahora.</div>
+  </section>
+
+  <section class="card">
+    <h2>Hard reset (actualizar mods)</h2>
+    <p>Baja los mods nuevos del pack y reinicia el server. Los jugadores conectados se van a desconectar por 1 o 2 minutos.</p>
+    <input type="password" id="clave" placeholder="Clave de administrador" autocomplete="current-password">
+    <button id="btn">Actualizar y reiniciar</button>
+    <div class="msg" id="msg"></div>
+    <div class="log" id="log"></div>
+  </section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+let ultimos = [];
+async function estado(){
+  try{
+    const r = await (await fetch('api/estado',{cache:'no-store'})).json();
+    $('cardEstado').className = 'card ' + (r.online ? 'on' : 'off');
+    $('estadoTxt').textContent = r.actualizando ? 'Actualizando mods…' : (r.online ? 'En línea' : 'Apagado o reiniciando');
+    $('num').innerHTML = `${r.conectados}<small> / ${r.max || '–'}</small>`;
+    ultimos = r.jugadores || [];
+    $('lista').innerHTML = ultimos.map(n => `<li><img src="https://mc-heads.net/avatar/${encodeURIComponent(n)}/24" alt="">${n.replace(/[<>&]/g,'')}</li>`).join('');
+    $('vacio').hidden = !(r.online && r.conectados === 0);
+    if (r.online && r.conectados > ultimos.length) $('vacio').hidden = true;
+  }catch(e){ $('estadoTxt').textContent = 'No se pudo consultar'; }
+}
+async function log(){
+  try{ const r = await (await fetch('api/log',{cache:'no-store'})).json(); $('log').textContent = r.log.slice(-4).join('\n'); }catch(e){}
+}
+$('btn').onclick = async () => {
+  const clave = $('clave').value;
+  if (!clave) { $('msg').textContent = 'Escribe la clave.'; return; }
+  const n = ultimos.length;
+  if (!confirm(n ? `Hay ${n} jugador(es) conectados. ¿Reiniciar igual?` : '¿Actualizar mods y reiniciar el server?')) return;
+  $('btn').disabled = true; $('msg').textContent = 'Enviando…';
+  try{
+    const res = await fetch('api/hardreset',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({clave})});
+    const r = await res.json();
+    $('msg').textContent = r.ok ? '✅ Actualizando. El server vuelve en 1–2 minutos.' : '❌ ' + r.error;
+    if (r.ok) $('clave').value = '';
+  }catch(e){ $('msg').textContent = '❌ No se pudo enviar.'; }
+  setTimeout(() => $('btn').disabled = false, 5000);
+};
+$('ip').onclick = () => navigator.clipboard?.writeText($('ip').textContent);
+estado(); log(); setInterval(estado, 10000); setInterval(log, 15000);
+</script>
+</body>
+</html>
