@@ -1879,6 +1879,11 @@ hash = "91bc1b6a40dd074343f54924e90388714bb1abe6000b4baeacc2ea6bda88af0f"
 metafile = true
 
 [[files]]
+file = "resourcepacks/cobbleverse-soundtrack.pw.toml"
+hash = "6c9f1e8ab3ec1c41a61e03d039036faae424e272862b07469288e6c66b13a6eb"
+metafile = true
+
+[[files]]
 file = "resourcepacks/comforts-modernized-v1-1.pw.toml"
 hash = "b2c9b328284c85511f6a687f19054392b7c27f9b96b29dec82be029df0e9150b"
 metafile = true
