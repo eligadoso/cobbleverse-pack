@@ -1,6 +1,6 @@
 name = "customsplashscreen-2.2.2.jar"
 filename = "customsplashscreen-2.2.2.jar"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/BwFQLeCh/versions/LspxE3dn/customsplashscreen-2.2.2.jar"

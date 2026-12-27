@@ -1,6 +1,6 @@
 name = "soundsbegone-fabric-1.6.0+mc1.21.jar"
 filename = "soundsbegone-fabric-1.6.0+mc1.21.jar"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/FOIvwGKz/versions/HJwHCWgs/soundsbegone-fabric-1.6.0%2Bmc1.21.jar"

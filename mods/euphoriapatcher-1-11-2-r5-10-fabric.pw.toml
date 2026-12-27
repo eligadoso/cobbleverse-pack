@@ -1,6 +1,6 @@
 name = "EuphoriaPatcher-1.11.2-r5.10-fabric.jar"
 filename = "EuphoriaPatcher-1.11.2-r5.10-fabric.jar"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/4H6sumDB/versions/i5Yuafoq/EuphoriaPatcher-1.11.2-r5.10-fabric.jar"

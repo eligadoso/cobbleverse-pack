@@ -1,0 +1,13 @@
+name = "vanilla-permissions-0.4.0+1.21.1.jar"
+filename = "vanilla-permissions-0.4.0+1.21.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/fdZkP5Bb/versions/kxyMZijw/vanilla-permissions-0.4.0%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "b16f9a265900b08b22c4014960cee3046c495dfd"
+
+[update]
+[update.modrinth]
+mod-id = "fdZkP5Bb"
+version = "kxyMZijw"

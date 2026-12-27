@@ -1,6 +1,6 @@
 name = "AdvancementPlaques-1.21.1-fabric-1.6.8.jar"
 filename = "AdvancementPlaques-1.21.1-fabric-1.6.8.jar"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/9NM0dXub/versions/g0SNjiMq/AdvancementPlaques-1.21.1-fabric-1.6.8.jar"

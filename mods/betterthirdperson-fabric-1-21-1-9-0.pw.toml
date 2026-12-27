@@ -1,6 +1,6 @@
 name = "BetterThirdPerson-Fabric-1.21-1.9.0.jar"
 filename = "BetterThirdPerson-Fabric-1.21-1.9.0.jar"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/G1s2WpNo/versions/QZTn8cTa/BetterThirdPerson-Fabric-1.21-1.9.0.jar"

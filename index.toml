@@ -1097,12 +1097,12 @@ metafile = true
 
 [[files]]
 file = "mods/advancementplaques-1-21-1-fabric-1-6-8.pw.toml"
-hash = "87cab7400f721565ee1c62302b3dea03200bc3729ebe85bc34db8d3b1846b320"
+hash = "1e35e33669433add30cc41a5ff2ee380ce50eba18c81ea78020406a922985bdf"
 metafile = true
 
 [[files]]
 file = "mods/apexhosting-partner-link-fabric-1-21-1-1-1-1.pw.toml"
-hash = "0702972457496ad7b66cd8e78b6a91cc600d9c0665672505613650868d7906ef"
+hash = "38c9464200200d7b861c8423bbc2e1021a5cc1a787b70a023234bbabfcb4a5e6"
 metafile = true
 
 [[files]]
@@ -1117,7 +1117,7 @@ metafile = true
 
 [[files]]
 file = "mods/badoptimizations-2-4-1-1-21-1.pw.toml"
-hash = "da94f557598c150460413e69e9b4119511bbab4c4587858bb3c8238d42189a9b"
+hash = "46fb3bb103199114559d2f746921a7c254c757a39bbcd102b7ce90e0dd35c1de"
 metafile = true
 
 [[files]]
@@ -1132,27 +1132,27 @@ metafile = true
 
 [[files]]
 file = "mods/betterbeds-fabric-1-4-0.pw.toml"
-hash = "7f66ba88156474f54482e8fd094b9be9844796fde73f429ed50a68ce193fa188"
+hash = "ae9aeb0022ab12a738b8d35af87acf7cd07cee97b9d1b00f7a95970f0e8c6116"
 metafile = true
 
 [[files]]
 file = "mods/betterf1-fabric-1-1-1-21-7.pw.toml"
-hash = "68e4f91b90f459b087487b776400e86c6fbd922ca66edbfad6a567e28c925ab6"
+hash = "0d7ee48349379f79b78717772fb260b98055d7dbd3a133cfe0c76cab0818e9a8"
 metafile = true
 
 [[files]]
 file = "mods/betterf3-11-0-3-fabric-1-21-1.pw.toml"
-hash = "4a13efd68a514ee1a9364bbbefea6d1c2e352b6056cfb8fe58139632080d945a"
+hash = "4d4333b6b0b880d166cbf2932e368005f2b4d32854d1ec24c324217d06de10bc"
 metafile = true
 
 [[files]]
 file = "mods/bettersearch-fabric-1-21-1-1-6-4.pw.toml"
-hash = "ed0cb7f0f418a560066f30b34bfc821f2ce141f6ff78e50f99fc0b5d2f09631a"
+hash = "da2aeae0713ebee8dc0dc1a1b22afac88d9e90dd07cd42c81a2254387da947ae"
 metafile = true
 
 [[files]]
 file = "mods/betterthirdperson-fabric-1-21-1-9-0.pw.toml"
-hash = "47dbaadd0528d6d68ebe9f8c81f3cb4cdbcb39a0d95adb2111d927f9defde631"
+hash = "b1e253884d2d1b544d3b2e0cd4b0a77ae176edd0e3082792a6aef50847f70c51"
 metafile = true
 
 [[files]]
@@ -1162,7 +1162,7 @@ metafile = true
 
 [[files]]
 file = "mods/brb-1-10-0-rc5-1-21.pw.toml"
-hash = "998c7e8ca66a9799400ed16c1dbbce0a6b50cfc1b7ca2e5d31eaca370f6e9b01"
+hash = "367d9560f393bd85abed95fe61d3797e31f1b02f76687581cc57f678cfc77e16"
 metafile = true
 
 [[files]]
@@ -1182,12 +1182,12 @@ metafile = true
 
 [[files]]
 file = "mods/catchindicator-fabric-3-1-1.pw.toml"
-hash = "b410314d632d682bcf15e84daa3450cc29e4526ab8ebc030f6c216a01d8e29f7"
+hash = "d66c3a1143ec0dfd4c9ae775f18c4feea6720741329d6cd5af8e7ae5bbea4c49"
 metafile = true
 
 [[files]]
 file = "mods/catchrate-display-fabric-2-12-11.pw.toml"
-hash = "6cb15d3ffb3a621d5388112d7fbcfd7461eb72f53feec1c7d57c2d2891616e03"
+hash = "781081b7fe252dc45171eb3d4fae55941dc5b9657d5c5ea517f6d8317feb7312"
 metafile = true
 
 [[files]]
@@ -1261,12 +1261,12 @@ metafile = true
 
 [[files]]
 file = "mods/continuity-3-0-0-1-21.pw.toml"
-hash = "b2a521514f9454d3cafcb8f44691c3060e8ed86c73792652954c3f15d4f0fe4a"
+hash = "832a90b1b0bb4ad748a093cc91d4caf7ca7927b4b3629a4406c62ef169e35dd0"
 metafile = true
 
 [[files]]
 file = "mods/controlling-fabric-1-21-1-19-0-5.pw.toml"
-hash = "0a08bf1116a79dc1371f7c6ccb0dcc7e82d8d2eb00df7878ac454ccacf51f7e8"
+hash = "2eba56b6f62e0458411823d4faba0c2c667e4fc4f6b0fdeda8b4f760d93ab566"
 metafile = true
 
 [[files]]
@@ -1276,7 +1276,7 @@ metafile = true
 
 [[files]]
 file = "mods/customsplashscreen-2-2-2.pw.toml"
-hash = "b790fd8639f96fe95458601544ea5e4d1cf53103838324a622ff8dd8982dcb48"
+hash = "a3ac254be27d8afd456002e0662ed8248f31ad001945950923bdb6df2fdfa691"
 metafile = true
 
 [[files]]
@@ -1291,12 +1291,12 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features-3-3-12-1-21-fabric.pw.toml"
-hash = "519dce8235e283d01dfcbf81db38bb1da62149db05a21988114171dcebdedd00"
+hash = "9c127f3d1328b17d3656d4db2b0bf2aca61f29875f2d490252524eb7e72318e3"
 metafile = true
 
 [[files]]
 file = "mods/entity-texture-features-7-2-7-1-21-fabric.pw.toml"
-hash = "6757b2d036c871175e73f87bc89974efbde8530a4a3194f62e5d145d94242f16"
+hash = "378e47cd694554c65bd64a6d00458411edccb09020dba81e4769c7c8c6d42b3a"
 metafile = true
 
 [[files]]
@@ -1306,7 +1306,7 @@ metafile = true
 
 [[files]]
 file = "mods/euphoriapatcher-1-11-2-r5-10-fabric.pw.toml"
-hash = "c40255132a324af86c26e6a7a5be5d5deb80df6d56a5976b301d75d0eee9d279"
+hash = "a0ccd23581a8eab0236b77930506860f84710fb16965be1f83f3c7a0130b069b"
 metafile = true
 
 [[files]]
@@ -1381,12 +1381,12 @@ metafile = true
 
 [[files]]
 file = "mods/immediatelyfast-fabric-1-6-15-1-21-1.pw.toml"
-hash = "0442d08fd02de215f7e4935afd09f8af127b8a56eff5640846772bc4e3b94197"
+hash = "6989bc463990cf4953f1ecb96c9a7efc21963a815d421cd09743c0ceb7685b70"
 metafile = true
 
 [[files]]
 file = "mods/infinite-music-0-4-6.pw.toml"
-hash = "c33b106be0ac93579889a8f0b3ab6a0ec6ebf95b145b102710f27481beb46bd4"
+hash = "5bff7d09d27bc925112b051f617a5b6811de48605e4e617d2b12b9d7f4ca3131"
 metafile = true
 
 [[files]]
@@ -1396,7 +1396,7 @@ metafile = true
 
 [[files]]
 file = "mods/iris-fabric-1-8-14-beta-1-mc1-21-1.pw.toml"
-hash = "fb76b6c435bd0427951f1980a91ea880b77ccb65393eb27722b1248235e6427b"
+hash = "7cbada013abcd40aa5d9465250d77c288b1f0df2522fd306c1111e2c9e044138"
 metafile = true
 
 [[files]]
@@ -1430,6 +1430,11 @@ hash = "912bf14134edc863777555c69283a8c9f5f6e271168cea3876f8cb97ce068b07"
 metafile = true
 
 [[files]]
+file = "mods/luckperms-fabric-5-4-140.pw.toml"
+hash = "17aa6c3e323f9d2cab4c51aaabe222269100cef00588e03458266935688247c7"
+metafile = true
+
+[[files]]
 file = "mods/luckys-cozyhome-refurnished-1-1-20.pw.toml"
 hash = "c6379c79cfb94394b26eedc0053ae5858aa2dcb9f60116f57bce2c8ec04d8863"
 metafile = true
@@ -1441,7 +1446,7 @@ metafile = true
 
 [[files]]
 file = "mods/lumyrei-1-1-4.pw.toml"
-hash = "72d7836bb4a76351ba92bb7e0f7bafef1c20205f46a2c158c2d099fe18e8c63c"
+hash = "5ebaaea26beaf212bafc80cd3ac16dc37e03feb5394b9e9f2feb30058c732f31"
 metafile = true
 
 [[files]]
@@ -1476,7 +1481,7 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu-11-0-5.pw.toml"
-hash = "c43029ac3add69033fea43386024c454dc9148364f2a3104a063fb5da9e0da2a"
+hash = "a9c56269e725ef87d274f3a6e04e33d6d76eda77587e1e71d350edd749bdf94d"
 metafile = true
 
 [[files]]
@@ -1486,17 +1491,17 @@ metafile = true
 
 [[files]]
 file = "mods/moreculling-fabric-1-21-1-1-0-11.pw.toml"
-hash = "edd0203fc02363eaaa0dd27976963768a65fba99eb54bd7fcbb91e2935441a5e"
+hash = "8833d34020dee2600320f6d7f32c55d6992f96bc107b11771d01756eaf433b0a"
 metafile = true
 
 [[files]]
 file = "mods/mousetweaks-fabric-mc1-21-2-26.pw.toml"
-hash = "73e69b994322ffaafb29f54175305434c1ecb8117ec72bd70e0beb319c38ac41"
+hash = "25ec108f0dfd584f200125d2ba7f2e9f5a4b9ac0e9294163755a1f2402f85c43"
 metafile = true
 
 [[files]]
 file = "mods/musicnotification-fabric-3-4-0-mc1-21-1.pw.toml"
-hash = "b79597719370aeb91eb46ed71ec5c9a97dfcda5833e85bb9cb7efa8096c30185"
+hash = "a0b35c9c13ab6db47e3ed6327a35ec2897cdddcfe0d06737b2d1d4f8e167479d"
 metafile = true
 
 [[files]]
@@ -1546,17 +1551,17 @@ metafile = true
 
 [[files]]
 file = "mods/paginatedadvancements-2-5-1.pw.toml"
-hash = "be4b27f036ce30fc23c58142a0d37d32378ec5070d2601f2d2ce6598c9b3bf8f"
+hash = "831516d5007a667196f6d0542f7214a30ee8a409821165ab85bff65eb1652989"
 metafile = true
 
 [[files]]
 file = "mods/particle-core-0-3-3-1-21.pw.toml"
-hash = "7df432654750aa478962fa29fda6130a0babaa782c6eb086a75f8894d7f7e1c9"
+hash = "4fd68d84f6ebf47ed22d1f9374e71dae7e6946f4071311477c872bf5d20f7ac0"
 metafile = true
 
 [[files]]
 file = "mods/particlerain-4-0-4-1-21-1-fabric.pw.toml"
-hash = "0674ece764fdb56c9934a783236d6bfbe5c9955fd9ff86a987527e65d39e37e4"
+hash = "492868c9965bbf2b7e2f34b1b8ccc6560e2e6f98496a92ff5444bce6fb4935a4"
 metafile = true
 
 [[files]]
@@ -1611,7 +1616,7 @@ metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options-fabric-2-2-4-mc1-21-1.pw.toml"
-hash = "2557db51e33b4934eb1f1f8b2bca0ff4425b790357534025567b871e13b89ed0"
+hash = "d3936c938c678673f519ba43b903f9c541c942af2fcc50a08cea91cd4ff7936a"
 metafile = true
 
 [[files]]
@@ -1626,7 +1631,7 @@ metafile = true
 
 [[files]]
 file = "mods/resourcepackoverrides-v21-1-0-1-21-1-fabric.pw.toml"
-hash = "aee1158fee484c2faa366f2de165cdaffb52b825227e490839372c4da26a3877"
+hash = "640c05a3473607402544731b20abd258c24b25c390460cec31f10309ce019c32"
 metafile = true
 
 [[files]]
@@ -1646,12 +1651,12 @@ metafile = true
 
 [[files]]
 file = "mods/searchables-fabric-1-21-1-1-0-2.pw.toml"
-hash = "183ff2c822ee6bc61012bdca2ff358ac9886ecb93816be5fef1956ac6b05441d"
+hash = "a0dac24181dded1e86d17ecd603f2d856906bc6f45527c6b617e27f01acf66ba"
 metafile = true
 
 [[files]]
 file = "mods/sodium-fabric-0-8-13-mc1-21-1.pw.toml"
-hash = "7c91b7884b211d97f93302962ef206db2daef7c355000f31c1c243ee2779106e"
+hash = "698d8dfa2fc7d2e7397743dabaf8977228bee300ce7477c7b3277b7fa258c812"
 metafile = true
 
 [[files]]
@@ -1676,7 +1681,7 @@ metafile = true
 
 [[files]]
 file = "mods/soundsbegone-fabric-1-6-0-mc1-21.pw.toml"
-hash = "c1181cf6cf9e27fb6cd08a9363a20c3806a8608e4465046c35409f4197670099"
+hash = "5bf9a6a513c239fb164ec597533a9e015500bc0129b7cd59aa226edbde8b8f22"
 metafile = true
 
 [[files]]
@@ -1721,7 +1726,7 @@ metafile = true
 
 [[files]]
 file = "mods/tooltipfix-1-1-1-1-20.pw.toml"
-hash = "c8e4de7af0f6925e1be12d026b7567d55e9a34cb52b57d1af7a87f81ca1fb01a"
+hash = "5386ab6f397da12a4c1fee78bf69068d074990d2f5229b9239b0648afbe2d8c8"
 metafile = true
 
 [[files]]
@@ -1730,8 +1735,18 @@ hash = "aa0e7a73f4c18542cfb2cd1d4fd1c4b2a7d929d898c0ecc45d368d7147d61daf"
 metafile = true
 
 [[files]]
+file = "mods/vanilla-permissions-0-4-0-1-21-1.pw.toml"
+hash = "fc68d13a45ee5b338679e01fdf9e239ae95452cfe88fb09021f8b5eba0f60111"
+metafile = true
+
+[[files]]
 file = "mods/vanillabackport-fabric-1-21-1-1-2-2.pw.toml"
 hash = "14a8143be1ec961456766e83f6dc3f765aa2901452ac413cdb321be9d4eece83"
+metafile = true
+
+[[files]]
+file = "mods/veinminer-fabric-2-14-1-1-21-1.pw.toml"
+hash = "2dee43db071f9699eabb87648759574e6c2ad8ea1c74e06e8c5069c789c5fc63"
 metafile = true
 
 [[files]]
@@ -1771,7 +1786,7 @@ metafile = true
 
 [[files]]
 file = "mods/zoomify-2-15-2-1-21-1.pw.toml"
-hash = "e2584138ea84e3f25f12c40035af496aff753071056c6473a16e5aae6f0087d9"
+hash = "4b31e515148da63fe6bcd81da243b2a6dc37d666cbd9ca5d8d5af7e1ea386822"
 metafile = true
 
 [[files]]

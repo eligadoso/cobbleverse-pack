@@ -1,6 +1,6 @@
 name = "catchrate-display-fabric-2.12.11.jar"
 filename = "catchrate-display-fabric-2.12.11.jar"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/vADO40xp/versions/kwuGXtUq/catchrate-display-fabric-2.12.11.jar"
