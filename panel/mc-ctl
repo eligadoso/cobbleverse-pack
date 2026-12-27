@@ -1,0 +1,12 @@
+#!/bin/bash
+# Acciones permitidas para el panel web (vía sudo). Solo acepta estos subcomandos.
+set -euo pipefail
+D=/home/amp/.ampdata/instances/COBBLEVERSE01/Minecraft
+case "${1:-}" in
+  start) sudo -u amp ampinstmgr start COBBLEVERSE01 >/dev/null 2>&1 & ;;
+  stop)  sudo -u amp ampinstmgr stop COBBLEVERSE01 >/dev/null 2>&1 & ;;
+  mods)  find "$D/mods" -maxdepth 1 -type f \( -name '*.jar' -o -name '*.disabled' \) -printf '%f\n' ;;
+  chat)  tail -n 20000 "$D/logs/latest.log" 2>/dev/null \
+           | grep -E '\[Server thread/INFO\]: (\[Not Secure\] )?<[A-Za-z0-9_]{2,16}> ' | tail -n 150 || true ;;
+  *) echo "uso: mc-ctl start|stop|mods|chat" >&2; exit 2 ;;
+esac

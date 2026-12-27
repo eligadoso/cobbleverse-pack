@@ -2,9 +2,9 @@
 # Instala el panel web y la sincronización de mods en el VPS. Ejecutar como root.
 set -euo pipefail
 cd "$(dirname "$0")"
-install -o root -g root -m 755 mc-sync mc-hardreset /usr/local/sbin/
+install -o root -g root -m 755 mc-sync mc-hardreset mc-ctl /usr/local/sbin/
 mkdir -p /opt/mcpanel && install -o root -g root -m 644 app.py index.html /opt/mcpanel/
-echo 'mcbot ALL=(root) NOPASSWD: /usr/local/sbin/mc-hardreset' > /etc/sudoers.d/mcpanel
+printf 'mcbot ALL=(root) NOPASSWD: /usr/local/sbin/mc-hardreset, /usr/local/sbin/mc-ctl\n' > /etc/sudoers.d/mcpanel
 chmod 440 /etc/sudoers.d/mcpanel && visudo -cf /etc/sudoers.d/mcpanel
 touch /var/log/mc-sync.log && chmod 644 /var/log/mc-sync.log
 cat > /etc/systemd/system/mcpanel.service <<'U'
