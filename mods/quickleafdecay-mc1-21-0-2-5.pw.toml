@@ -1,0 +1,13 @@
+name = "quickleafdecay-mc1.21-0.2.5.jar"
+filename = "quickleafdecay-mc1.21-0.2.5.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/3Puj7Mln/versions/VNzCv91q/quickleafdecay-mc1.21-0.2.5.jar"
+hash-format = "sha1"
+hash = "bc04ffdc56d5255a1778e6919afb588220aaa153"
+
+[update]
+[update.modrinth]
+mod-id = "3Puj7Mln"
+version = "VNzCv91q"

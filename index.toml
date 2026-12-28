@@ -1630,6 +1630,11 @@ hash = "e3280a57c2d04e2b6db47bce3facf8904a61ba4c23f16c96ae6c0e2cc1095cf4"
 metafile = true
 
 [[files]]
+file = "mods/quickleafdecay-mc1-21-0-2-5.pw.toml"
+hash = "5ad331847bf3814cc4ec3f6d0c164bb6d9d899d49ccbb2b271ee7e71a700fc70"
+metafile = true
+
+[[files]]
 file = "mods/rctapi-fabric-1-21-1-0-16-2-beta.pw.toml"
 hash = "6b66e785d153435f1c0d9c751cdad4f31225adec3119eb5e783161877f8b6059"
 metafile = true
