@@ -206,5 +206,245 @@
   "icono": "johto_league_trophy.png",
   "tipo": "campeon",
   "region": "Johto"
+ },
+ {
+  "id": "hoenn/defeat_petra",
+  "lider": "Roxanne",
+  "medalla": "Medalla Piedra",
+  "icono": "hoenn_stone_badge.png",
+  "tipo": "gym",
+  "region": "Hoenn"
+ },
+ {
+  "id": "hoenn/defeat_rudi",
+  "lider": "Brawly",
+  "medalla": "Medalla Puño",
+  "icono": "hoenn_knuckle_badge.png",
+  "tipo": "gym",
+  "region": "Hoenn"
+ },
+ {
+  "id": "hoenn/defeat_walter",
+  "lider": "Wattson",
+  "medalla": "Medalla Dinamo",
+  "icono": "hoenn_dynamo_badge.png",
+  "tipo": "gym",
+  "region": "Hoenn"
+ },
+ {
+  "id": "hoenn/defeat_fiammetta",
+  "lider": "Flannery",
+  "medalla": "Medalla Calor",
+  "icono": "hoenn_heat_badge.png",
+  "tipo": "gym",
+  "region": "Hoenn"
+ },
+ {
+  "id": "hoenn/defeat_norman",
+  "lider": "Norman",
+  "medalla": "Medalla Equilibrio",
+  "icono": "hoenn_balance_badge.png",
+  "tipo": "gym",
+  "region": "Hoenn"
+ },
+ {
+  "id": "hoenn/defeat_alice",
+  "lider": "Winona",
+  "medalla": "Medalla Pluma",
+  "icono": "hoenn_feather_badge.png",
+  "tipo": "gym",
+  "region": "Hoenn"
+ },
+ {
+  "id": "hoenn/defeat_tell",
+  "lider": "Tate y Liza",
+  "medalla": "Medalla Mente",
+  "icono": "hoenn_mind_badge.png",
+  "tipo": "gym",
+  "region": "Hoenn"
+ },
+ {
+  "id": "hoenn/defeat_adriano",
+  "lider": "Wallace",
+  "medalla": "Medalla Lluvia",
+  "icono": "hoenn_rain_badge.png",
+  "tipo": "gym",
+  "region": "Hoenn"
+ },
+ {
+  "id": "hoenn/defeat_elite_fosco",
+  "lider": "Sidney",
+  "medalla": "Alto Mando",
+  "icono": "dark_bass.png",
+  "tipo": "elite",
+  "region": "Hoenn"
+ },
+ {
+  "id": "hoenn/defeat_elite_ester",
+  "lider": "Phoebe",
+  "medalla": "Alto Mando",
+  "icono": "ghost_bloom.png",
+  "tipo": "elite",
+  "region": "Hoenn"
+ },
+ {
+  "id": "hoenn/defeat_elite_frida",
+  "lider": "Glacia",
+  "medalla": "Alto Mando",
+  "icono": "ice_necklace.png",
+  "tipo": "elite",
+  "region": "Hoenn"
+ },
+ {
+  "id": "hoenn/defeat_elite_drake",
+  "lider": "Drake",
+  "medalla": "Alto Mando",
+  "icono": "dragon_cap.png",
+  "tipo": "elite",
+  "region": "Hoenn"
+ },
+ {
+  "id": "hoenn/defeat_champion_rocco",
+  "lider": "Steven",
+  "medalla": "Campeón de Hoenn",
+  "icono": "hoenn_league_trophy.png",
+  "tipo": "campeon",
+  "region": "Hoenn"
+ },
+ {
+  "id": "sinnoh/defeat_pedro",
+  "lider": "Roark",
+  "medalla": "Medalla Lignito",
+  "icono": "sinnoh_coal_badge.png",
+  "tipo": "gym",
+  "region": "Sinnoh"
+ },
+ {
+  "id": "sinnoh/defeat_gardenia",
+  "lider": "Gardenia",
+  "medalla": "Medalla Bosque",
+  "icono": "sinnoh_forest_badge.png",
+  "tipo": "gym",
+  "region": "Sinnoh"
+ },
+ {
+  "id": "sinnoh/defeat_marzia",
+  "lider": "Maylene",
+  "medalla": "Medalla Adoquín",
+  "icono": "sinnoh_cobble_badge.png",
+  "tipo": "gym",
+  "region": "Sinnoh"
+ },
+ {
+  "id": "sinnoh/defeat_omar",
+  "lider": "Crasher Wake",
+  "medalla": "Medalla Ciénaga",
+  "icono": "sinnoh_fen_badge.png",
+  "tipo": "gym",
+  "region": "Sinnoh"
+ },
+ {
+  "id": "sinnoh/defeat_fannie",
+  "lider": "Fantina",
+  "medalla": "Medalla Reliquia",
+  "icono": "sinnoh_relic_badge.png",
+  "tipo": "gym",
+  "region": "Sinnoh"
+ },
+ {
+  "id": "sinnoh/defeat_ferruccio",
+  "lider": "Byron",
+  "medalla": "Medalla Mina",
+  "icono": "sinnoh_mine_badge.png",
+  "tipo": "gym",
+  "region": "Sinnoh"
+ },
+ {
+  "id": "sinnoh/defeat_bianca",
+  "lider": "Candice",
+  "medalla": "Medalla Carámbano",
+  "icono": "sinnoh_icicle_badge.png",
+  "tipo": "gym",
+  "region": "Sinnoh"
+ },
+ {
+  "id": "sinnoh/defeat_corrado",
+  "lider": "Volkner",
+  "medalla": "Medalla Faro",
+  "icono": "sinnoh_beacon_badge.png",
+  "tipo": "gym",
+  "region": "Sinnoh"
+ },
+ {
+  "id": "sinnoh/defeat_elite_aaron",
+  "lider": "Aaron",
+  "medalla": "Alto Mando",
+  "icono": "bug_net.png",
+  "tipo": "elite",
+  "region": "Sinnoh"
+ },
+ {
+  "id": "sinnoh/defeat_elite_terrie",
+  "lider": "Bertha",
+  "medalla": "Alto Mando",
+  "icono": "ground_shawl.png",
+  "tipo": "elite",
+  "region": "Sinnoh"
+ },
+ {
+  "id": "sinnoh/defeat_elite_vulcano",
+  "lider": "Flint",
+  "medalla": "Alto Mando",
+  "icono": "fire_flint.png",
+  "tipo": "elite",
+  "region": "Sinnoh"
+ },
+ {
+  "id": "sinnoh/defeat_elite_luciano",
+  "lider": "Lucian",
+  "medalla": "Alto Mando",
+  "icono": "psychic_volume.png",
+  "tipo": "elite",
+  "region": "Sinnoh"
+ },
+ {
+  "id": "sinnoh/defeat_champion_camilla",
+  "lider": "Cynthia",
+  "medalla": "Campeona de Sinnoh",
+  "icono": "sinnoh_league_trophy.png",
+  "tipo": "campeon",
+  "region": "Sinnoh"
+ },
+ {
+  "id": "sinnoh/defeat_commander_mars",
+  "lider": "Mars",
+  "medalla": "Equipo Galaxia",
+  "icono": "verity_proof.png",
+  "tipo": "galaxia",
+  "region": "Sinnoh"
+ },
+ {
+  "id": "sinnoh/defeat_commander_jupiter",
+  "lider": "Jupiter",
+  "medalla": "Equipo Galaxia",
+  "icono": "acuity_proof.png",
+  "tipo": "galaxia",
+  "region": "Sinnoh"
+ },
+ {
+  "id": "sinnoh/defeat_commander_saturn",
+  "lider": "Saturn",
+  "medalla": "Equipo Galaxia",
+  "icono": "valor_proof.png",
+  "tipo": "galaxia",
+  "region": "Sinnoh"
+ },
+ {
+  "id": "sinnoh/defeat_boss_cyrus",
+  "lider": "Cyrus",
+  "medalla": "Jefe del Equipo Galaxia",
+  "icono": "red_chain.png",
+  "tipo": "galaxia",
+  "region": "Sinnoh"
  }
 ]

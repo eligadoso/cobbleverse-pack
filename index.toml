@@ -1057,6 +1057,10 @@ file = "datapacks/COBBLEVERSE-DP-v23-CF.zip"
 hash = "199ddd435e351a03b966d8f5cb37bca3f9f7072289fc5f4dd4d43e6cb8088dfb"
 
 [[files]]
+file = "datapacks/COBBLEVERSE-Hoenn-DP.zip"
+hash = "68a1d6f49353eb75d970aaef03dbdba8eafe163d2259d45313c2430f8497817b"
+
+[[files]]
 file = "datapacks/COBBLEVERSE-Johto-DP.zip"
 hash = "6ec080be3acd58bdc48740da122efcb21a639d839e6607d656cdb3192397d45a"
 
@@ -1069,15 +1073,11 @@ file = "datapacks/COBBLEVERSE-RCT-DP-v21.zip"
 hash = "cf2959740b95a83204daa7fe860f78fb89255b79986732396a1c7d56097d65bf"
 
 [[files]]
-file = "datapacks/extra/COBBLEVERSE-Hoenn-DP.zip"
-hash = "68a1d6f49353eb75d970aaef03dbdba8eafe163d2259d45313c2430f8497817b"
-
-[[files]]
-file = "datapacks/extra/COBBLEVERSE-Sinnoh-DP.zip"
+file = "datapacks/COBBLEVERSE-Sinnoh-DP.zip"
 hash = "b2e93ad20f27e96af87f589b8a9653c2f8ce7ed661adf412ba002d0ffec6cc32"
 
 [[files]]
-file = "datapacks/extra/Terralith-DP.zip"
+file = "datapacks/Terralith-DP.zip"
 hash = "d0f5b0f88152d494cb51c6c06f2b5e52617df9860b2f383d00c85338d81ab164"
 
 [[files]]
