@@ -1206,6 +1206,11 @@ hash = "2298c76d8c812af054e0183677d429ebe100131875b8af06bdff288b406a7515"
 metafile = true
 
 [[files]]
+file = "mods/chunky-fabric-1-4-23.pw.toml"
+hash = "03af935daa0f303a6991bf084e84dd30cf3d1b064c0425171ab1689e8b3c4831"
+metafile = true
+
+[[files]]
 file = "mods/cloth-config-15-0-140-fabric.pw.toml"
 hash = "48ba46de27d7742c7d4aa263a0f258a19951a13d8fb719cbe472aabfeffec16b"
 metafile = true
