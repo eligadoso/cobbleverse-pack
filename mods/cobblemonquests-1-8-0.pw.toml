@@ -1,0 +1,13 @@
+name = "cobblemonquests-1.8.0.jar"
+filename = "cobblemonquests-1.8.0.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/4ShL0DGz/versions/ti1WbgTQ/cobblemonquests-1.8.0.jar"
+hash-format = "sha1"
+hash = "786b9dde670bf58d40db9a895b477b12bda17105"
+
+[update]
+[update.modrinth]
+mod-id = "4ShL0DGz"
+version = "ti1WbgTQ"

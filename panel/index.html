@@ -209,7 +209,8 @@ async function jugadores(){
   $('jugadores').innerHTML = r.jugadores.map((j, ji) => {
     const meds = GYM.map((g, gi) => {
       const m = j.medallas[g.id];
-      const sep = (gi > 0 && GYM[gi-1].tipo !== g.tipo) ? '<span class="sep"></span>' : '';
+      const nuevaReg = gi > 0 && GYM[gi-1].region !== g.region;
+      const sep = nuevaReg ? '<div style="flex-basis:100%;height:0"></div>' : ((gi > 0 && GYM[gi-1].tipo !== g.tipo) ? '<span class="sep"></span>' : '');
       return `${sep}<span class="med ${m ? 'si' : 'no'}" data-j="${ji}" data-g="${gi}"><img src="medallas/${g.icono}" alt=""></span>`;
     }).join('');
     const n = Object.keys(j.medallas).length;
@@ -222,7 +223,7 @@ async function jugadores(){
 }
 function tipHtml(j, g){
   const m = j.medallas[g.id];
-  let h = `<b>${esc(g.medalla)} · ${esc(g.lider)}</b>`;
+  let h = `<b>${esc(g.medalla)} · ${esc(g.lider)}</b><span class="v">${esc(g.region)}</span>`;
   if (!m) return h + '<span class="v">Todavía no la gana.</span>';
   h += `<span class="v">Ganada ${esc(fechaMed(m.fecha))}</span>`;
   if (!m.equipo) return h + '<div class="v" style="margin-top:6px">Equipo no registrado (la ganó antes de que se empezaran a guardar los equipos).</div>';

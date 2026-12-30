@@ -17,6 +17,8 @@ from datetime import datetime
 DB = sqlite3.connect("/var/lib/mcpanel/panel.db", check_same_thread=False)
 DB.executescript("""CREATE TABLE IF NOT EXISTS meta(k TEXT PRIMARY KEY, v TEXT);
 CREATE TABLE IF NOT EXISTS victorias(uuid TEXT, gym TEXT, fecha TEXT, equipo TEXT, PRIMARY KEY(uuid, gym));""")
+# ids antiguos sin región (solo Kanto) -> "kanto/<id>"
+DB.execute("UPDATE OR IGNORE victorias SET gym='kanto/'||gym WHERE gym NOT LIKE '%/%'"); DB.commit()
 _datos = {"jugadores": [], "t": 0}
 
 def _fecha(s):

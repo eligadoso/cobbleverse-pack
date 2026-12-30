@@ -1057,6 +1057,10 @@ file = "datapacks/COBBLEVERSE-DP-v23-CF.zip"
 hash = "199ddd435e351a03b966d8f5cb37bca3f9f7072289fc5f4dd4d43e6cb8088dfb"
 
 [[files]]
+file = "datapacks/COBBLEVERSE-Johto-DP.zip"
+hash = "6ec080be3acd58bdc48740da122efcb21a639d839e6607d656cdb3192397d45a"
+
+[[files]]
 file = "datapacks/COBBLEVERSE-Loot-DP-v12.zip"
 hash = "c6d8bf27c2e31ecaf10c498dd25d6d34860d9ba16fd644b3eaa9188911d8a2c4"
 
@@ -1067,10 +1071,6 @@ hash = "cf2959740b95a83204daa7fe860f78fb89255b79986732396a1c7d56097d65bf"
 [[files]]
 file = "datapacks/extra/COBBLEVERSE-Hoenn-DP.zip"
 hash = "68a1d6f49353eb75d970aaef03dbdba8eafe163d2259d45313c2430f8497817b"
-
-[[files]]
-file = "datapacks/extra/COBBLEVERSE-Johto-DP.zip"
-hash = "6ec080be3acd58bdc48740da122efcb21a639d839e6607d656cdb3192397d45a"
 
 [[files]]
 file = "datapacks/extra/COBBLEVERSE-Sinnoh-DP.zip"
@@ -1240,6 +1240,11 @@ file = "mods/cobblemon-battle-positions-1.1.3.jar"
 hash = "d76bbd753763dde4a552d1a86b8bc6ceee9abcb00fa1bd29b6c2e389079437ed"
 
 [[files]]
+file = "mods/cobblemon-battle-tower-fabric-1-11-24.pw.toml"
+hash = "e1ef5c88b4065f5d7a3a227ed98d18f60d8c47b547a6506b331344ce90448404"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon-fabric-1-8-4-1-21-1.pw.toml"
 hash = "263d6d5bbdd1ca921f189923bab4c0aaf41148aa64edff59f0c7f839823d689e"
 metafile = true
@@ -1247,6 +1252,11 @@ metafile = true
 [[files]]
 file = "mods/cobblemonexpall-fabric-0-0-2.pw.toml"
 hash = "3ac4fa883e9836fc4827be6f48fd21654dd93b647c2d1a86d643d2ae896bb1f7"
+metafile = true
+
+[[files]]
+file = "mods/cobblemonquests-1-8-0.pw.toml"
+hash = "8f70fcf3f4bd3b95c5b7dd690cbdca19867b7bf1d7516ce37d04415d617b8f81"
 metafile = true
 
 [[files]]
@@ -1407,6 +1417,11 @@ metafile = true
 [[files]]
 file = "mods/immediatelyfast-fabric-1-6-15-1-21-1.pw.toml"
 hash = "6989bc463990cf4953f1ecb96c9a7efc21963a815d421cd09743c0ceb7685b70"
+metafile = true
+
+[[files]]
+file = "mods/impactor-fabric-5-3-5-1-21-1.pw.toml"
+hash = "5cadf19807eab1dcb7c1499fe3f6d4ed0b9d3bba619060f06258389b2d6e92d1"
 metafile = true
 
 [[files]]
@@ -1792,6 +1807,11 @@ metafile = true
 [[files]]
 file = "mods/waystones-fabric-1-21-1-21-1-46.pw.toml"
 hash = "d24705e9ad9e2717079e508e954999142fb629b699cf476e846134fda12ba0c7"
+metafile = true
+
+[[files]]
+file = "mods/wild-battle-api-fabric-1-1-2.pw.toml"
+hash = "20a998f321cea5c0c105b12748a9a58c158b3e1ff60fb448a88b28919e9d52e7"
 metafile = true
 
 [[files]]

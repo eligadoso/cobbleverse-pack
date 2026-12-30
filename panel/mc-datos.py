@@ -55,7 +55,7 @@ def main():
         for k, v in adv.items():
             if k.startswith("cobbleverse:trainer/") and isinstance(v, dict) and v.get("done"):
                 fechas = list((v.get("criteria") or {}).values())
-                medallas[k.rsplit("/", 1)[-1]] = min(fechas) if fechas else None
+                medallas["/".join(k.split("/")[-2:])] = min(fechas) if fechas else None
         juego = 0
         try:
             st = json.load(open(os.path.join(W, "stats", f)))

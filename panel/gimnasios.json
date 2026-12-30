@@ -1,15 +1,210 @@
 [
- {"id":"defeat_brock","lider":"Brock","medalla":"Medalla Roca","icono":"kanto_boulder_badge.png","tipo":"gym"},
- {"id":"defeat_misty","lider":"Misty","medalla":"Medalla Cascada","icono":"kanto_cascade_badge.png","tipo":"gym"},
- {"id":"defeat_ltsurge","lider":"Lt. Surge","medalla":"Medalla Trueno","icono":"kanto_thunder_badge.png","tipo":"gym"},
- {"id":"defeat_erika","lider":"Erika","medalla":"Medalla Arcoíris","icono":"kanto_rainbow_badge.png","tipo":"gym"},
- {"id":"defeat_koga","lider":"Koga","medalla":"Medalla Alma","icono":"kanto_soul_badge.png","tipo":"gym"},
- {"id":"defeat_sabrina","lider":"Sabrina","medalla":"Medalla Pantano","icono":"kanto_marsh_badge.png","tipo":"gym"},
- {"id":"defeat_blaine","lider":"Blaine","medalla":"Medalla Volcán","icono":"kanto_volcano_badge.png","tipo":"gym"},
- {"id":"defeat_giovanni","lider":"Giovanni","medalla":"Medalla Tierra","icono":"kanto_earth_badge.png","tipo":"gym"},
- {"id":"defeat_elite_lorelei","lider":"Lorelei","medalla":"Alto Mando","icono":"never_melt_ice.png","tipo":"elite"},
- {"id":"defeat_elite_bruno","lider":"Bruno","medalla":"Alto Mando","icono":"punching_glove.png","tipo":"elite"},
- {"id":"defeat_elite_agatha","lider":"Agatha","medalla":"Alto Mando","icono":"spell_tag.png","tipo":"elite"},
- {"id":"defeat_elite_lance","lider":"Lance","medalla":"Alto Mando","icono":"dragon_scale.png","tipo":"elite"},
- {"id":"defeat_champion_blue","lider":"Blue","medalla":"Campeón de Kanto","icono":"kanto_league_trophy.png","tipo":"campeon"}
+ {
+  "id": "kanto/defeat_brock",
+  "lider": "Brock",
+  "medalla": "Medalla Roca",
+  "icono": "kanto_boulder_badge.png",
+  "tipo": "gym",
+  "region": "Kanto"
+ },
+ {
+  "id": "kanto/defeat_misty",
+  "lider": "Misty",
+  "medalla": "Medalla Cascada",
+  "icono": "kanto_cascade_badge.png",
+  "tipo": "gym",
+  "region": "Kanto"
+ },
+ {
+  "id": "kanto/defeat_ltsurge",
+  "lider": "Lt. Surge",
+  "medalla": "Medalla Trueno",
+  "icono": "kanto_thunder_badge.png",
+  "tipo": "gym",
+  "region": "Kanto"
+ },
+ {
+  "id": "kanto/defeat_erika",
+  "lider": "Erika",
+  "medalla": "Medalla Arcoíris",
+  "icono": "kanto_rainbow_badge.png",
+  "tipo": "gym",
+  "region": "Kanto"
+ },
+ {
+  "id": "kanto/defeat_koga",
+  "lider": "Koga",
+  "medalla": "Medalla Alma",
+  "icono": "kanto_soul_badge.png",
+  "tipo": "gym",
+  "region": "Kanto"
+ },
+ {
+  "id": "kanto/defeat_sabrina",
+  "lider": "Sabrina",
+  "medalla": "Medalla Pantano",
+  "icono": "kanto_marsh_badge.png",
+  "tipo": "gym",
+  "region": "Kanto"
+ },
+ {
+  "id": "kanto/defeat_blaine",
+  "lider": "Blaine",
+  "medalla": "Medalla Volcán",
+  "icono": "kanto_volcano_badge.png",
+  "tipo": "gym",
+  "region": "Kanto"
+ },
+ {
+  "id": "kanto/defeat_giovanni",
+  "lider": "Giovanni",
+  "medalla": "Medalla Tierra",
+  "icono": "kanto_earth_badge.png",
+  "tipo": "gym",
+  "region": "Kanto"
+ },
+ {
+  "id": "kanto/defeat_elite_lorelei",
+  "lider": "Lorelei",
+  "medalla": "Alto Mando",
+  "icono": "never_melt_ice.png",
+  "tipo": "elite",
+  "region": "Kanto"
+ },
+ {
+  "id": "kanto/defeat_elite_bruno",
+  "lider": "Bruno",
+  "medalla": "Alto Mando",
+  "icono": "punching_glove.png",
+  "tipo": "elite",
+  "region": "Kanto"
+ },
+ {
+  "id": "kanto/defeat_elite_agatha",
+  "lider": "Agatha",
+  "medalla": "Alto Mando",
+  "icono": "spell_tag.png",
+  "tipo": "elite",
+  "region": "Kanto"
+ },
+ {
+  "id": "kanto/defeat_elite_lance",
+  "lider": "Lance",
+  "medalla": "Alto Mando",
+  "icono": "dragon_scale.png",
+  "tipo": "elite",
+  "region": "Kanto"
+ },
+ {
+  "id": "kanto/defeat_champion_blue",
+  "lider": "Blue",
+  "medalla": "Campeón de Kanto",
+  "icono": "kanto_league_trophy.png",
+  "tipo": "campeon",
+  "region": "Kanto"
+ },
+ {
+  "id": "johto/defeat_valerio",
+  "lider": "Falkner",
+  "medalla": "Medalla Céfiro",
+  "icono": "johto_zephyr_badge.png",
+  "tipo": "gym",
+  "region": "Johto"
+ },
+ {
+  "id": "johto/defeat_raffaello",
+  "lider": "Bugsy",
+  "medalla": "Medalla Colmena",
+  "icono": "johto_hive_badge.png",
+  "tipo": "gym",
+  "region": "Johto"
+ },
+ {
+  "id": "johto/defeat_chiara",
+  "lider": "Whitney",
+  "medalla": "Medalla Planicie",
+  "icono": "johto_plain_badge.png",
+  "tipo": "gym",
+  "region": "Johto"
+ },
+ {
+  "id": "johto/defeat_angelo",
+  "lider": "Morty",
+  "medalla": "Medalla Niebla",
+  "icono": "johto_fog_badge.png",
+  "tipo": "gym",
+  "region": "Johto"
+ },
+ {
+  "id": "johto/defeat_furio",
+  "lider": "Chuck",
+  "medalla": "Medalla Tormenta",
+  "icono": "johto_storm_badge.png",
+  "tipo": "gym",
+  "region": "Johto"
+ },
+ {
+  "id": "johto/defeat_jasmine",
+  "lider": "Jasmine",
+  "medalla": "Medalla Mineral",
+  "icono": "johto_mineral_badge.png",
+  "tipo": "gym",
+  "region": "Johto"
+ },
+ {
+  "id": "johto/defeat_alfredo",
+  "lider": "Pryce",
+  "medalla": "Medalla Glaciar",
+  "icono": "johto_glacier_badge.png",
+  "tipo": "gym",
+  "region": "Johto"
+ },
+ {
+  "id": "johto/defeat_sandra",
+  "lider": "Clair",
+  "medalla": "Medalla Dragón",
+  "icono": "johto_rising_badge.png",
+  "tipo": "gym",
+  "region": "Johto"
+ },
+ {
+  "id": "johto/defeat_elite_pino",
+  "lider": "Will",
+  "medalla": "Alto Mando",
+  "icono": "power_lens.png",
+  "tipo": "elite",
+  "region": "Johto"
+ },
+ {
+  "id": "johto/defeat_elite_koga",
+  "lider": "Koga",
+  "medalla": "Alto Mando",
+  "icono": "loaded_dice.png",
+  "tipo": "elite",
+  "region": "Johto"
+ },
+ {
+  "id": "johto/defeat_elite_bruno",
+  "lider": "Bruno",
+  "medalla": "Alto Mando",
+  "icono": "muscle_band.png",
+  "tipo": "elite",
+  "region": "Johto"
+ },
+ {
+  "id": "johto/defeat_elite_karen",
+  "lider": "Karen",
+  "medalla": "Alto Mando",
+  "icono": "razor_claw.png",
+  "tipo": "elite",
+  "region": "Johto"
+ },
+ {
+  "id": "johto/defeat_champion_lance",
+  "lider": "Lance",
+  "medalla": "Campeón de Johto",
+  "icono": "johto_league_trophy.png",
+  "tipo": "campeon",
+  "region": "Johto"
+ }
 ]

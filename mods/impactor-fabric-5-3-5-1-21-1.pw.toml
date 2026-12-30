@@ -1,0 +1,13 @@
+name = "Impactor-Fabric-5.3.5+1.21.1.jar"
+filename = "Impactor-Fabric-5.3.5+1.21.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/LdBYVaPS/versions/KwNU9SQW/Impactor-Fabric-5.3.5%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "ceff2e3529c651ef14cce700ab6c65002d93e9b4"
+
+[update]
+[update.modrinth]
+mod-id = "LdBYVaPS"
+version = "KwNU9SQW"
