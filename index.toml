@@ -97,6 +97,54 @@ file = "config/catchrate-display.json"
 hash = "58ef6267cb77a541130f858dcb25533161b0d322bc7aaf31010e1ee18fd3af16"
 
 [[files]]
+file = "config/cobbleboss/boss-battle-check.toml"
+hash = "b03957b547ac1723a94b6e6f4845cf735735134a8c887fb3b5341d19e5f2be7a"
+
+[[files]]
+file = "config/cobbleboss/boss-capture.toml"
+hash = "00a0580243746e56b43f3acc9968ee8f50113b4c4ba637a5a4780f11e2476461"
+
+[[files]]
+file = "config/cobbleboss/boss-immune.toml"
+hash = "f1836c129dac6663597267d3e8f5282734f21821952ee3bf0e699a673d815d88"
+
+[[files]]
+file = "config/cobbleboss/boss-level.toml"
+hash = "d717e66e6b1dee627df666a5162eb6cb2b3e91a457d1f1bba56b72e0eebcf2f4"
+
+[[files]]
+file = "config/cobbleboss/boss-music.toml"
+hash = "ea5a2cdf6f3df42f1a175106df3bbb8f9f5ae0a5045b6e258980b4fc1477e07c"
+
+[[files]]
+file = "config/cobbleboss/boss-penalty.toml"
+hash = "b97ae16d3b0d110cb822b122479488920250106bc5668e1f534a62eb7e1542ac"
+
+[[files]]
+file = "config/cobbleboss/boss-reward.toml"
+hash = "b3b1cec2548f87d1d09d4e4425b940bdb087df20ee780b52cd83cc91dab9ed05"
+
+[[files]]
+file = "config/cobbleboss/boss-shield.toml"
+hash = "a8da45f065ceae0ec19240caefd3219be0e342e9ccabf158c6b5a2b3d0e6f06e"
+
+[[files]]
+file = "config/cobbleboss/boss-spawn.toml"
+hash = "2880b7c7b7b94e79599159f4b4f086503e46a5d2b1dc67f1c1950c505ddce04c"
+
+[[files]]
+file = "config/cobbleboss/level-mapping.json"
+hash = "93546778ecbf839503f13c9d0e32b12ef4d41078c89c6ed9d453f61942451bc7"
+
+[[files]]
+file = "config/cobbleboss/player-level-limit.toml"
+hash = "2094af30e70fb0699a38afec0b1d353ddc653059540fbe1273aacae8d0fa0a5b"
+
+[[files]]
+file = "config/cobbleboss/pokemon-max-level.json"
+hash = "0a86172f133b48e6f16a1f31890086cb736eadce680ae53d85430206b7ca8acd"
+
+[[files]]
 file = "config/cobblecuisine.json"
 hash = "e04f86e878e4c52068a3656027ca72fa45e7d1a71191a9c344d1551aa261c7e6"
 
@@ -1061,6 +1109,10 @@ file = "datapacks/COBBLEVERSE-Hoenn-DP.zip"
 hash = "68a1d6f49353eb75d970aaef03dbdba8eafe163d2259d45313c2430f8497817b"
 
 [[files]]
+file = "datapacks/COBBLEVERSE-Jefes-Tilin.zip"
+hash = "21d24f98d4f56efd58513745af8605c8625c11bb3e964a9205bf7da8247f9bc1"
+
+[[files]]
 file = "datapacks/COBBLEVERSE-Johto-DP.zip"
 hash = "6ec080be3acd58bdc48740da122efcb21a639d839e6607d656cdb3192397d45a"
 
@@ -1216,6 +1268,11 @@ hash = "48ba46de27d7742c7d4aa263a0f258a19951a13d8fb719cbe472aabfeffec16b"
 metafile = true
 
 [[files]]
+file = "mods/cobbleboss-6-0-0-fabric.pw.toml"
+hash = "306db6ab2ea1446bac16335c1d801d9ec401e871cf30ce7d3f5eb3a55b346ff5"
+metafile = true
+
+[[files]]
 file = "mods/cobblecuisine-2-2-0-1-8-4-alpha1.pw.toml"
 hash = "c3dfe07659d89e912a9d217a9e65caf1598a6f37bfeb6f6cfec4454952a9528a"
 metafile = true
@@ -1252,6 +1309,11 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-fabric-1-8-4-1-21-1.pw.toml"
 hash = "263d6d5bbdd1ca921f189923bab4c0aaf41148aa64edff59f0c7f839823d689e"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-incubator-fabric-1-1-4.pw.toml"
+hash = "506109d7a4bb34589507447e7492faa415c9e5b10ffdd9e57a0a09c67c84dea7"
 metafile = true
 
 [[files]]
@@ -1440,6 +1502,11 @@ hash = "0f4d491984355cafdade826f12d383f242644ba6c7d1ae389411d0c600d0e8c7"
 metafile = true
 
 [[files]]
+file = "mods/inventoryprofilesnext-fabric-1-21-1-2-2-6.pw.toml"
+hash = "955984c5e64d630a39ca66e0aaaf319758a5c3676defa5f71b9d420409025e69"
+metafile = true
+
+[[files]]
 file = "mods/iris-fabric-1-8-14-beta-1-mc1-21-1.pw.toml"
 hash = "7cbada013abcd40aa5d9465250d77c288b1f0df2522fd306c1111e2c9e044138"
 metafile = true
@@ -1462,6 +1529,11 @@ metafile = true
 [[files]]
 file = "mods/lenientdeath-1-2-5-1-21-1.pw.toml"
 hash = "becb8294aca0885ee8281db1e3d0a361cd19c83b09b81ede7b45c239ab3290a7"
+metafile = true
+
+[[files]]
+file = "mods/libipn-fabric-1-21-1-6-6-3.pw.toml"
+hash = "84d5e6e85a5199b73c874d05b5c4dc16759df1e556ca3dce43de35d47af5107c"
 metafile = true
 
 [[files]]
@@ -1518,6 +1590,10 @@ metafile = true
 file = "mods/mobsbegone-0-0-9.pw.toml"
 hash = "37d7b8e407e71f73246e93ea3f4d268993520ffcab7f0ee36356e090594dc8db"
 metafile = true
+
+[[files]]
+file = "mods/mochila-lateral-1.0.0+mc1.21.1.jar"
+hash = "206dacdc39b472e5811e633608960cc51cb9b3ab2bbb19c75af7c08a64a106cc"
 
 [[files]]
 file = "mods/modernfix-fabric-5-25-1-mc1-21-1.pw.toml"
@@ -1782,6 +1858,11 @@ metafile = true
 [[files]]
 file = "mods/tooltipfix-1-1-1-1-20.pw.toml"
 hash = "5386ab6f397da12a4c1fee78bf69068d074990d2f5229b9239b0648afbe2d8c8"
+metafile = true
+
+[[files]]
+file = "mods/trashslot-fabric-1-21-1-21-1-11.pw.toml"
+hash = "2930d8a6d5de57c13cd9274b3925c331b3526d89854c1320d4db495b2fb3a181"
 metafile = true
 
 [[files]]

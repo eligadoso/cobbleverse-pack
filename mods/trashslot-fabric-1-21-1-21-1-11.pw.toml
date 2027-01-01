@@ -1,0 +1,13 @@
+name = "trashslot-fabric-1.21.1-21.1.11.jar"
+filename = "trashslot-fabric-1.21.1-21.1.11.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vRYk0bv7/versions/apJG54CW/trashslot-fabric-1.21.1-21.1.11.jar"
+hash-format = "sha1"
+hash = "1e58a95ebfd9c2078fcba4100f1afa80512c9f94"
+
+[update]
+[update.modrinth]
+mod-id = "vRYk0bv7"
+version = "apJG54CW"

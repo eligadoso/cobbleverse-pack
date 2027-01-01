@@ -1,0 +1,9 @@
+bossLevelMultiplier = 1.15
+minBossLevel = 20
+maxBossLevel = 100
+includePCPokemon = false
+scaleByMaxLevel = true
+enableCustomLevelMapping = false
+enableLevelRandom = true
+randomMin = -3
+randomMax = 5

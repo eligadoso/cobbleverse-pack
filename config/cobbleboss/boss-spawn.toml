@@ -1,0 +1,7 @@
+enableBossSpawn = true
+checkIntervalTicks = 6000
+spawnChance = 0.25
+enableSpawnTimeRandom = true
+randomValueMin = 1000
+randomValueMax = 3000
+spawnFrequency = 1
