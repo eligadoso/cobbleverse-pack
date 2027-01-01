@@ -1592,8 +1592,8 @@ hash = "37d7b8e407e71f73246e93ea3f4d268993520ffcab7f0ee36356e090594dc8db"
 metafile = true
 
 [[files]]
-file = "mods/mochila-lateral-1.0.0+mc1.21.1.jar"
-hash = "206dacdc39b472e5811e633608960cc51cb9b3ab2bbb19c75af7c08a64a106cc"
+file = "mods/mochila-lateral-1.1.0+mc1.21.1.jar"
+hash = "dd9587590dd614d714effcbfd5efd1f177dff6a2fd9a7acc736e48fd1301cba4"
 
 [[files]]
 file = "mods/modernfix-fabric-5-25-1-mc1-21-1.pw.toml"
